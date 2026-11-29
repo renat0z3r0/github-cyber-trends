@@ -8,17 +8,17 @@ layout: home
 
 A daily curated digest of new, actively maintained open-source cybersecurity repositories, across 15 categories.
 
-## Latest digest (2026-11-28)
+## Latest digest (2026-11-29)
 
-Full text: [digests/2026/11/2026-11-28.md](digests/2026/11/2026-11-28.md)
+Full text: [digests/2026/11/2026-11-29.md](digests/2026/11/2026-11-29.md)
 
 ## Top picks today
-- [certeu/vigilo](https://github.com/certeu/vigilo)
-  - Open-sourced by CERT-EU, it brings agent-driven security review of your own code and running apps from a trusted EU institution.
-- [InditexTech/cerbia](https://github.com/InditexTech/cerbia)
-  - A production-minded threat detection library for LLM pipelines from a major enterprise (Inditex), easy to drop into existing AI stacks.
-- [HackingLZ/AgentProvocateur](https://github.com/HackingLZ/AgentProvocateur)
-  - Turns deception against AI-driven attackers into something you can test, a defence area that is growing fast.
+- [scottsturrock/open-suite](https://github.com/scottsturrock/open-suite)
+  - A full open-source alternative to Burp Suite (proxy, Repeater, Intruder, Collaborator) that is gaining stars fast, useful for web testing without licences.
+- [obielin/skillshield](https://github.com/obielin/skillshield)
+  - Scans AI agent skills before installation, closing a supply-chain gap that attackers increasingly abuse.
+- [dynatrace-oss/koney](https://github.com/dynatrace-oss/koney)
+  - Brings deception (auto-rotated traps and honeytokens) into Kubernetes as declarative policies, maintained by Dynatrace.
 
 ---
 
@@ -26,17 +26,17 @@ Full text: [digests/2026/11/2026-11-28.md](digests/2026/11/2026-11-28.md)
 
 Digest quotidiano e curato di repository open source di cybersecurity, nuovi e attivamente mantenuti, in 15 categorie.
 
-## Ultimo digest (2026-11-28)
+## Ultimo digest (2026-11-29)
 
-Testo completo: [digests/2026/11/2026-11-28.md](digests/2026/11/2026-11-28.md)
+Testo completo: [digests/2026/11/2026-11-29.md](digests/2026/11/2026-11-29.md)
 
 ## Più interessanti oggi
-- [certeu/vigilo](https://github.com/certeu/vigilo)
-  - Rilasciato da CERT-EU, porta la revisione di sicurezza guidata da agenti AI sul proprio codice e sulle proprie app da una fonte istituzionale europea affidabile.
-- [InditexTech/cerbia](https://github.com/InditexTech/cerbia)
-  - Libreria di rilevamento minacce per pipeline LLM pensata per la produzione da una grande azienda (Inditex), facile da integrare negli stack AI esistenti.
-- [HackingLZ/AgentProvocateur](https://github.com/HackingLZ/AgentProvocateur)
-  - Rende testabile la deception contro attaccanti guidati da AI, un'area difensiva in rapida crescita.
+- [scottsturrock/open-suite](https://github.com/scottsturrock/open-suite)
+  - Alternativa open-source completa a Burp Suite (proxy, Repeater, Intruder, Collaborator) già a ~675 stelle in poche settimane, utile per chi fa web testing senza licenze.
+- [obielin/skillshield](https://github.com/obielin/skillshield)
+  - Scansiona le skill degli agenti AI prima dell'installazione, colmando un buco di supply chain sempre più sfruttato.
+- [dynatrace-oss/koney](https://github.com/dynatrace-oss/koney)
+  - Porta la deception (trappole e honeytoken con rotazione automatica) dentro Kubernetes come policy dichiarative, mantenuto da Dynatrace.
 
 <a id="archive"></a>
 
@@ -44,6 +44,7 @@ Testo completo: [digests/2026/11/2026-11-28.md](digests/2026/11/2026-11-28.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-11-29 | [digests/2026/11/2026-11-29.md](digests/2026/11/2026-11-29.md) |
 | 2026-11-28 | [digests/2026/11/2026-11-28.md](digests/2026/11/2026-11-28.md) |
 | 2026-11-27 | [digests/2026/11/2026-11-27.md](digests/2026/11/2026-11-27.md) |
 | 2026-11-26 | [digests/2026/11/2026-11-26.md](digests/2026/11/2026-11-26.md) |
