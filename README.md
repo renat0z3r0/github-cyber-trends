@@ -20,17 +20,17 @@ Sparse categories are kept visible and tagged *(few valid results today)*.
 
 Content license: [CC BY 4.0](LICENSE).
 
-## Latest digest (2026-11-29)
+## Latest digest (2026-11-30)
 
-Full text: [digests/2026/11/2026-11-29.md](digests/2026/11/2026-11-29.md)
+Full text: [digests/2026/11/2026-11-30.md](digests/2026/11/2026-11-30.md)
 
 ## Top picks today
-- [scottsturrock/open-suite](https://github.com/scottsturrock/open-suite)
-  - A full open-source alternative to Burp Suite (proxy, Repeater, Intruder, Collaborator) that is gaining stars fast, useful for web testing without licences.
-- [obielin/skillshield](https://github.com/obielin/skillshield)
-  - Scans AI agent skills before installation, closing a supply-chain gap that attackers increasingly abuse.
-- [dynatrace-oss/koney](https://github.com/dynatrace-oss/koney)
-  - Brings deception (auto-rotated traps and honeytokens) into Kubernetes as declarative policies, maintained by Dynatrace.
+- [secureagentics/Adrian-OSS](https://github.com/secureagentics/Adrian-OSS)
+  - Open-source runtime security for AI agents (already 600+ stars) that catches malicious tool use, prompt injection and policy drift in real time, a control many agentic deployments still lack.
+- [ANSSI-FR/dfir-ogre](https://github.com/ANSSI-FR/dfir-ogre)
+  - Released by ANSSI, it extracts Windows forensic artefacts from DFIR-ORC archives, speeding up post-incident analysis for teams already collecting with ORC.
+- [frack113/sigmacatch](https://github.com/frack113/sigmacatch)
+  - From SigmaHQ maintainer frack113, it captures real Windows events and matches them against Sigma rules to produce regression data, making detection testing repeatable.
 
 ---
 
@@ -52,17 +52,17 @@ Le categorie con pochi risultati validi restano visibili e sono segnalate con *(
 
 Licenza dei contenuti: [CC BY 4.0](LICENSE).
 
-## Ultimo digest (2026-11-29)
+## Ultimo digest (2026-11-30)
 
-Testo completo: [digests/2026/11/2026-11-29.md](digests/2026/11/2026-11-29.md)
+Testo completo: [digests/2026/11/2026-11-30.md](digests/2026/11/2026-11-30.md)
 
 ## Più interessanti oggi
-- [scottsturrock/open-suite](https://github.com/scottsturrock/open-suite)
-  - Alternativa open-source completa a Burp Suite (proxy, Repeater, Intruder, Collaborator) già a ~675 stelle in poche settimane, utile per chi fa web testing senza licenze.
-- [obielin/skillshield](https://github.com/obielin/skillshield)
-  - Scansiona le skill degli agenti AI prima dell'installazione, colmando un buco di supply chain sempre più sfruttato.
-- [dynatrace-oss/koney](https://github.com/dynatrace-oss/koney)
-  - Porta la deception (trappole e honeytoken con rotazione automatica) dentro Kubernetes come policy dichiarative, mantenuto da Dynatrace.
+- [secureagentics/Adrian-OSS](https://github.com/secureagentics/Adrian-OSS)
+  - Sicurezza runtime open source per agenti AI (già oltre 600 stelle): intercetta in tempo reale tool use malevolo, prompt injection e deriva dalle policy, un controllo che oggi manca in molti deployment agentici.
+- [ANSSI-FR/dfir-ogre](https://github.com/ANSSI-FR/dfir-ogre)
+  - Rilasciato da ANSSI, estrae gli artefatti forensi Windows dagli archivi DFIR-ORC: utile a chi già usa ORC per la raccolta e vuole accelerare l'analisi post-incidente.
+- [frack113/sigmacatch](https://github.com/frack113/sigmacatch)
+  - Dal maintainer SigmaHQ frack113, cattura eventi Windows reali e li confronta con le regole Sigma per generare dati di regressione: test delle detection finalmente ripetibili.
 
 <a id="archive"></a>
 
@@ -70,6 +70,7 @@ Testo completo: [digests/2026/11/2026-11-29.md](digests/2026/11/2026-11-29.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-11-30 | [digests/2026/11/2026-11-30.md](digests/2026/11/2026-11-30.md) |
 | 2026-11-29 | [digests/2026/11/2026-11-29.md](digests/2026/11/2026-11-29.md) |
 | 2026-11-28 | [digests/2026/11/2026-11-28.md](digests/2026/11/2026-11-28.md) |
 | 2026-11-27 | [digests/2026/11/2026-11-27.md](digests/2026/11/2026-11-27.md) |
