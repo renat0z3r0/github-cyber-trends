@@ -8,17 +8,17 @@ layout: home
 
 A daily curated digest of new, actively maintained open-source cybersecurity repositories, across 15 categories.
 
-## Latest digest (2026-11-30)
+## Latest digest (2026-12-01)
 
-Full text: [digests/2026/11/2026-11-30.md](digests/2026/11/2026-11-30.md)
+Full text: [digests/2026/12/2026-12-01.md](digests/2026/12/2026-12-01.md)
 
 ## Top picks today
-- [secureagentics/Adrian-OSS](https://github.com/secureagentics/Adrian-OSS)
-  - Open-source runtime security for AI agents (already 600+ stars) that catches malicious tool use, prompt injection and policy drift in real time, a control many agentic deployments still lack.
-- [ANSSI-FR/dfir-ogre](https://github.com/ANSSI-FR/dfir-ogre)
-  - Released by ANSSI, it extracts Windows forensic artefacts from DFIR-ORC archives, speeding up post-incident analysis for teams already collecting with ORC.
-- [frack113/sigmacatch](https://github.com/frack113/sigmacatch)
-  - From SigmaHQ maintainer frack113, it captures real Windows events and matches them against Sigma rules to produce regression data, making detection testing repeatable.
+- [garagon/aguara](https://github.com/garagon/aguara)
+  - Open-source engine for AI agent and supply-chain trust, two converging attack surfaces that still lack mature controls.
+- [quarkslab/sighthouse](https://github.com/quarkslab/sighthouse)
+  - From Quarkslab, it recovers function names, prototypes and library origins in binaries across IDA, Ghidra and Binary Ninja, speeding up triage of stripped firmware and malware.
+- [cisagov/Detection_Rules](https://github.com/cisagov/Detection_Rules)
+  - Detection rules published directly by CISA and updated today, an authoritative baseline to import into your SIEM.
 
 ---
 
@@ -26,17 +26,17 @@ Full text: [digests/2026/11/2026-11-30.md](digests/2026/11/2026-11-30.md)
 
 Digest quotidiano e curato di repository open source di cybersecurity, nuovi e attivamente mantenuti, in 15 categorie.
 
-## Ultimo digest (2026-11-30)
+## Ultimo digest (2026-12-01)
 
-Testo completo: [digests/2026/11/2026-11-30.md](digests/2026/11/2026-11-30.md)
+Testo completo: [digests/2026/12/2026-12-01.md](digests/2026/12/2026-12-01.md)
 
 ## Più interessanti oggi
-- [secureagentics/Adrian-OSS](https://github.com/secureagentics/Adrian-OSS)
-  - Sicurezza runtime open source per agenti AI (già oltre 600 stelle): intercetta in tempo reale tool use malevolo, prompt injection e deriva dalle policy, un controllo che oggi manca in molti deployment agentici.
-- [ANSSI-FR/dfir-ogre](https://github.com/ANSSI-FR/dfir-ogre)
-  - Rilasciato da ANSSI, estrae gli artefatti forensi Windows dagli archivi DFIR-ORC: utile a chi già usa ORC per la raccolta e vuole accelerare l'analisi post-incidente.
-- [frack113/sigmacatch](https://github.com/frack113/sigmacatch)
-  - Dal maintainer SigmaHQ frack113, cattura eventi Windows reali e li confronta con le regole Sigma per generare dati di regressione: test delle detection finalmente ripetibili.
+- [garagon/aguara](https://github.com/garagon/aguara)
+  - Motore open source che valuta la fiducia di agenti AI e supply chain, due superfici d'attacco che oggi convergono e su cui mancano controlli maturi.
+- [quarkslab/sighthouse](https://github.com/quarkslab/sighthouse)
+  - Da Quarkslab, recupera nomi di funzione, prototipi e librerie d'origine nei binari su IDA, Ghidra e Binary Ninja: accelera molto il triage di firmware e malware stripped.
+- [cisagov/Detection_Rules](https://github.com/cisagov/Detection_Rules)
+  - Regole di detection pubblicate direttamente da CISA e aggiornate oggi, una base autorevole da importare nel SIEM.
 
 <a id="archive"></a>
 
@@ -44,6 +44,7 @@ Testo completo: [digests/2026/11/2026-11-30.md](digests/2026/11/2026-11-30.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-01 | [digests/2026/12/2026-12-01.md](digests/2026/12/2026-12-01.md) |
 | 2026-11-30 | [digests/2026/11/2026-11-30.md](digests/2026/11/2026-11-30.md) |
 | 2026-11-29 | [digests/2026/11/2026-11-29.md](digests/2026/11/2026-11-29.md) |
 | 2026-11-28 | [digests/2026/11/2026-11-28.md](digests/2026/11/2026-11-28.md) |
