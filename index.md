@@ -8,17 +8,17 @@ layout: home
 
 A daily curated digest of new, actively maintained open-source cybersecurity repositories, across 15 categories.
 
-## Latest digest (2026-12-01)
+## Latest digest (2026-12-02)
 
-Full text: [digests/2026/12/2026-12-01.md](digests/2026/12/2026-12-01.md)
+Full text: [digests/2026/12/2026-12-02.md](digests/2026/12/2026-12-02.md)
 
 ## Top picks today
-- [garagon/aguara](https://github.com/garagon/aguara)
-  - Open-source engine for AI agent and supply-chain trust, two converging attack surfaces that still lack mature controls.
-- [quarkslab/sighthouse](https://github.com/quarkslab/sighthouse)
-  - From Quarkslab, it recovers function names, prototypes and library origins in binaries across IDA, Ghidra and Binary Ninja, speeding up triage of stripped firmware and malware.
-- [cisagov/Detection_Rules](https://github.com/cisagov/Detection_Rules)
-  - Detection rules published directly by CISA and updated today, an authoritative baseline to import into your SIEM.
+- [Last-emo-boy/rikune](https://github.com/Last-emo-boy/rikune)
+  - Cross-platform reverse-engineering engine with CLI and MCP server covering native, mobile and WASM/JS binaries, useful for bringing binary analysis into AI-agent workflows.
+- [Raven-Gt/ai-agent-attack-signatures](https://github.com/Raven-Gt/ai-agent-attack-signatures)
+  - Traffic signatures and a detection methodology for AI pentest agents, based on an audit of 65 frameworks: concrete material for blue teams as automated attacks grow.
+- [sundew-sh/sundew](https://github.com/sundew-sh/sundew)
+  - Honeypot built for AI agents, with a unique persona per deployment to detect and classify automated traffic: a fresh take on deception.
 
 ---
 
@@ -26,17 +26,17 @@ Full text: [digests/2026/12/2026-12-01.md](digests/2026/12/2026-12-01.md)
 
 Digest quotidiano e curato di repository open source di cybersecurity, nuovi e attivamente mantenuti, in 15 categorie.
 
-## Ultimo digest (2026-12-01)
+## Ultimo digest (2026-12-02)
 
-Testo completo: [digests/2026/12/2026-12-01.md](digests/2026/12/2026-12-01.md)
+Testo completo: [digests/2026/12/2026-12-02.md](digests/2026/12/2026-12-02.md)
 
 ## Più interessanti oggi
-- [garagon/aguara](https://github.com/garagon/aguara)
-  - Motore open source che valuta la fiducia di agenti AI e supply chain, due superfici d'attacco che oggi convergono e su cui mancano controlli maturi.
-- [quarkslab/sighthouse](https://github.com/quarkslab/sighthouse)
-  - Da Quarkslab, recupera nomi di funzione, prototipi e librerie d'origine nei binari su IDA, Ghidra e Binary Ninja: accelera molto il triage di firmware e malware stripped.
-- [cisagov/Detection_Rules](https://github.com/cisagov/Detection_Rules)
-  - Regole di detection pubblicate direttamente da CISA e aggiornate oggi, una base autorevole da importare nel SIEM.
+- [Last-emo-boy/rikune](https://github.com/Last-emo-boy/rikune)
+  - Motore di reverse engineering multipiattaforma con CLI e server MCP che copre binari nativi, mobile e WASM/JS: utile per portare l'analisi binaria dentro i workflow con agenti AI.
+- [Raven-Gt/ai-agent-attack-signatures](https://github.com/Raven-Gt/ai-agent-attack-signatures)
+  - Firme di traffico e metodologia per rilevare gli agenti AI di pentest, basate su un audit di 65 framework: materiale concreto per i blue team mentre gli attacchi automatizzati crescono.
+- [sundew-sh/sundew](https://github.com/sundew-sh/sundew)
+  - Honeypot pensato per gli agenti AI, con una persona diversa a ogni deploy per rilevare e classificare il traffico automatizzato: un approccio nuovo alla deception.
 
 <a id="archive"></a>
 
@@ -44,6 +44,7 @@ Testo completo: [digests/2026/12/2026-12-01.md](digests/2026/12/2026-12-01.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-02 | [digests/2026/12/2026-12-02.md](digests/2026/12/2026-12-02.md) |
 | 2026-12-01 | [digests/2026/12/2026-12-01.md](digests/2026/12/2026-12-01.md) |
 | 2026-11-30 | [digests/2026/11/2026-11-30.md](digests/2026/11/2026-11-30.md) |
 | 2026-11-29 | [digests/2026/11/2026-11-29.md](digests/2026/11/2026-11-29.md) |
