@@ -20,17 +20,17 @@ Sparse categories are kept visible and tagged *(few valid results today)*.
 
 Content license: [CC BY 4.0](LICENSE).
 
-## Latest digest (2026-12-02)
+## Latest digest (2026-12-03)
 
-Full text: [digests/2026/12/2026-12-02.md](digests/2026/12/2026-12-02.md)
+Full text: [digests/2026/12/2026-12-03.md](digests/2026/12/2026-12-03.md)
 
 ## Top picks today
-- [Last-emo-boy/rikune](https://github.com/Last-emo-boy/rikune)
-  - Cross-platform reverse-engineering engine with CLI and MCP server covering native, mobile and WASM/JS binaries, useful for bringing binary analysis into AI-agent workflows.
-- [Raven-Gt/ai-agent-attack-signatures](https://github.com/Raven-Gt/ai-agent-attack-signatures)
-  - Traffic signatures and a detection methodology for AI pentest agents, based on an audit of 65 frameworks: concrete material for blue teams as automated attacks grow.
-- [sundew-sh/sundew](https://github.com/sundew-sh/sundew)
-  - Honeypot built for AI agents, with a unique persona per deployment to detect and classify automated traffic: a fresh take on deception.
+- [peg/snare](https://github.com/peg/snare)
+  - Credential canaries built for AI agents: fake AWS, SSH, Kubernetes, Git and npm keys that alert the moment anything uses them, a simple way to catch compromised or overly curious agents.
+- [capture0x/redwitness](https://github.com/capture0x/redwitness)
+  - Pentest platform for LLM apps, RAG and agents that hunts prompt injection, jailbreaks, data leaks and poisoned MCP tools with replay-verified evidence: launched in late November and already rising fast.
+- [SiteQ8/LLM-DFIR](https://github.com/SiteQ8/LLM-DFIR)
+  - Forensic artifact taxonomy, triage script and incident response playbooks for AI, LLM, MCP and Copilot artifacts on Windows, macOS and Linux: fills a real gap for DFIR teams.
 
 ---
 
@@ -52,17 +52,17 @@ Le categorie con pochi risultati validi restano visibili e sono segnalate con *(
 
 Licenza dei contenuti: [CC BY 4.0](LICENSE).
 
-## Ultimo digest (2026-12-02)
+## Ultimo digest (2026-12-03)
 
-Testo completo: [digests/2026/12/2026-12-02.md](digests/2026/12/2026-12-02.md)
+Testo completo: [digests/2026/12/2026-12-03.md](digests/2026/12/2026-12-03.md)
 
 ## Più interessanti oggi
-- [Last-emo-boy/rikune](https://github.com/Last-emo-boy/rikune)
-  - Motore di reverse engineering multipiattaforma con CLI e server MCP che copre binari nativi, mobile e WASM/JS: utile per portare l'analisi binaria dentro i workflow con agenti AI.
-- [Raven-Gt/ai-agent-attack-signatures](https://github.com/Raven-Gt/ai-agent-attack-signatures)
-  - Firme di traffico e metodologia per rilevare gli agenti AI di pentest, basate su un audit di 65 framework: materiale concreto per i blue team mentre gli attacchi automatizzati crescono.
-- [sundew-sh/sundew](https://github.com/sundew-sh/sundew)
-  - Honeypot pensato per gli agenti AI, con una persona diversa a ogni deploy per rilevare e classificare il traffico automatizzato: un approccio nuovo alla deception.
+- [peg/snare](https://github.com/peg/snare)
+  - Canary di credenziali pensati per gli agenti AI: finte chiavi AWS, SSH, Kubernetes, Git e npm che fanno scattare un alert appena qualcuno le usa, un modo semplice per scoprire agenti compromessi o troppo curiosi.
+- [capture0x/redwitness](https://github.com/capture0x/redwitness)
+  - Piattaforma di pentest per app LLM, RAG e agenti che cerca prompt injection, jailbreak, fughe di dati e tool MCP avvelenati con evidenze riproducibili: nata a fine novembre e già in crescita rapida.
+- [SiteQ8/LLM-DFIR](https://github.com/SiteQ8/LLM-DFIR)
+  - Tassonomia degli artefatti forensi, script di triage e playbook di incident response per gli artefatti di AI, LLM, MCP e Copilot su Windows, macOS e Linux: colma un vuoto concreto per i team DFIR.
 
 <a id="archive"></a>
 
@@ -70,6 +70,7 @@ Testo completo: [digests/2026/12/2026-12-02.md](digests/2026/12/2026-12-02.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-03 | [digests/2026/12/2026-12-03.md](digests/2026/12/2026-12-03.md) |
 | 2026-12-02 | [digests/2026/12/2026-12-02.md](digests/2026/12/2026-12-02.md) |
 | 2026-12-01 | [digests/2026/12/2026-12-01.md](digests/2026/12/2026-12-01.md) |
 | 2026-11-30 | [digests/2026/11/2026-11-30.md](digests/2026/11/2026-11-30.md) |
