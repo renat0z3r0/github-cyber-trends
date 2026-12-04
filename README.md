@@ -20,17 +20,17 @@ Sparse categories are kept visible and tagged *(few valid results today)*.
 
 Content license: [CC BY 4.0](LICENSE).
 
-## Latest digest (2026-12-03)
+## Latest digest (2026-12-04)
 
-Full text: [digests/2026/12/2026-12-03.md](digests/2026/12/2026-12-03.md)
+Full text: [digests/2026/12/2026-12-04.md](digests/2026/12/2026-12-04.md)
 
 ## Top picks today
-- [peg/snare](https://github.com/peg/snare)
-  - Credential canaries built for AI agents: fake AWS, SSH, Kubernetes, Git and npm keys that alert the moment anything uses them, a simple way to catch compromised or overly curious agents.
-- [capture0x/redwitness](https://github.com/capture0x/redwitness)
-  - Pentest platform for LLM apps, RAG and agents that hunts prompt injection, jailbreaks, data leaks and poisoned MCP tools with replay-verified evidence: launched in late November and already rising fast.
-- [SiteQ8/LLM-DFIR](https://github.com/SiteQ8/LLM-DFIR)
-  - Forensic artifact taxonomy, triage script and incident response playbooks for AI, LLM, MCP and Copilot artifacts on Windows, macOS and Linux: fills a real gap for DFIR teams.
+- [cisco-ai-defense/defenseclaw](https://github.com/cisco-ai-defense/defenseclaw)
+  - Cisco's security governance layer for AI coding agents and agentic runtimes: it scans capabilities before use, inspects runtime traffic and exports audit evidence, already past 900 stars.
+- [DimitriFourny/fast-decomp](https://github.com/DimitriFourny/fast-decomp)
+  - Static x86-64 decompiler in Rust for PE and ELF, launched in late November and already past 500 stars: it decompiles whole programs hundreds of times faster than headless Ghidra.
+- [aws-samples/sample-incident-response-agent](https://github.com/aws-samples/sample-incident-response-agent)
+  - Read-only, analyst-in-the-loop AI agent from AWS that triages suspected AWS security events, separates facts from inference and maps findings to the Threat Technique Catalog and ATT&CK.
 
 ---
 
@@ -52,17 +52,17 @@ Le categorie con pochi risultati validi restano visibili e sono segnalate con *(
 
 Licenza dei contenuti: [CC BY 4.0](LICENSE).
 
-## Ultimo digest (2026-12-03)
+## Ultimo digest (2026-12-04)
 
-Testo completo: [digests/2026/12/2026-12-03.md](digests/2026/12/2026-12-03.md)
+Testo completo: [digests/2026/12/2026-12-04.md](digests/2026/12/2026-12-04.md)
 
 ## Più interessanti oggi
-- [peg/snare](https://github.com/peg/snare)
-  - Canary di credenziali pensati per gli agenti AI: finte chiavi AWS, SSH, Kubernetes, Git e npm che fanno scattare un alert appena qualcuno le usa, un modo semplice per scoprire agenti compromessi o troppo curiosi.
-- [capture0x/redwitness](https://github.com/capture0x/redwitness)
-  - Piattaforma di pentest per app LLM, RAG e agenti che cerca prompt injection, jailbreak, fughe di dati e tool MCP avvelenati con evidenze riproducibili: nata a fine novembre e già in crescita rapida.
-- [SiteQ8/LLM-DFIR](https://github.com/SiteQ8/LLM-DFIR)
-  - Tassonomia degli artefatti forensi, script di triage e playbook di incident response per gli artefatti di AI, LLM, MCP e Copilot su Windows, macOS e Linux: colma un vuoto concreto per i team DFIR.
+- [cisco-ai-defense/defenseclaw](https://github.com/cisco-ai-defense/defenseclaw)
+  - Governance di sicurezza firmata Cisco per agenti di coding AI e runtime agentici: analizza le capacità prima dell'uso, ispeziona il traffico a runtime ed esporta evidenze di audit, già oltre 900 stelle.
+- [DimitriFourny/fast-decomp](https://github.com/DimitriFourny/fast-decomp)
+  - Decompilatore statico x86-64 in Rust per PE ed ELF, nato a fine novembre e già oltre 500 stelle: decompila programmi interi centinaia di volte più in fretta di Ghidra in modalità headless.
+- [aws-samples/sample-incident-response-agent](https://github.com/aws-samples/sample-incident-response-agent)
+  - Agente AI di AWS in sola lettura e con l'analista nel ciclo che fa il triage di sospetti eventi di sicurezza su AWS, separa fatti e ipotesi e mappa i risultati su Threat Technique Catalog e ATT&CK.
 
 <a id="archive"></a>
 
@@ -70,6 +70,7 @@ Testo completo: [digests/2026/12/2026-12-03.md](digests/2026/12/2026-12-03.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-04 | [digests/2026/12/2026-12-04.md](digests/2026/12/2026-12-04.md) |
 | 2026-12-03 | [digests/2026/12/2026-12-03.md](digests/2026/12/2026-12-03.md) |
 | 2026-12-02 | [digests/2026/12/2026-12-02.md](digests/2026/12/2026-12-02.md) |
 | 2026-12-01 | [digests/2026/12/2026-12-01.md](digests/2026/12/2026-12-01.md) |
