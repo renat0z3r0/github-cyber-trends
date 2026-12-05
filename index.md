@@ -8,17 +8,17 @@ layout: home
 
 A daily curated digest of new, actively maintained open-source cybersecurity repositories, across 15 categories.
 
-## Latest digest (2026-12-04)
+## Latest digest (2026-12-05)
 
-Full text: [digests/2026/12/2026-12-04.md](digests/2026/12/2026-12-04.md)
+Full text: [digests/2026/12/2026-12-05.md](digests/2026/12/2026-12-05.md)
 
 ## Top picks today
-- [cisco-ai-defense/defenseclaw](https://github.com/cisco-ai-defense/defenseclaw)
-  - Cisco's security governance layer for AI coding agents and agentic runtimes: it scans capabilities before use, inspects runtime traffic and exports audit evidence, already past 900 stars.
-- [DimitriFourny/fast-decomp](https://github.com/DimitriFourny/fast-decomp)
-  - Static x86-64 decompiler in Rust for PE and ELF, launched in late November and already past 500 stars: it decompiles whole programs hundreds of times faster than headless Ghidra.
-- [aws-samples/sample-incident-response-agent](https://github.com/aws-samples/sample-incident-response-agent)
-  - Read-only, analyst-in-the-loop AI agent from AWS that triages suspected AWS security events, separates facts from inference and maps findings to the Threat Technique Catalog and ATT&CK.
+- [SAP/cloud-active-defense](https://github.com/SAP/cloud-active-defense)
+  - SAP's active-defense layer brings deception straight into cloud applications, planting decoys in application traffic to catch attackers before they reach data, with commits as recent as this week.
+- [w00tzenheimer/d810-ng](https://github.com/w00tzenheimer/d810-ng)
+  - A refreshed, tested and optimized take on the well-known D-810 IDA Pro plugin that deobfuscates code at decompilation time and is under active development.
+- [HalaAli198/ModelShield](https://github.com/HalaAli198/ModelShield)
+  - Detects malicious ML models at runtime by attributing eBPF-traced syscalls to individual model operations, a concrete defensive building block for the AI supply chain.
 
 ---
 
@@ -26,17 +26,17 @@ Full text: [digests/2026/12/2026-12-04.md](digests/2026/12/2026-12-04.md)
 
 Digest quotidiano e curato di repository open source di cybersecurity, nuovi e attivamente mantenuti, in 15 categorie.
 
-## Ultimo digest (2026-12-04)
+## Ultimo digest (2026-12-05)
 
-Testo completo: [digests/2026/12/2026-12-04.md](digests/2026/12/2026-12-04.md)
+Testo completo: [digests/2026/12/2026-12-05.md](digests/2026/12/2026-12-05.md)
 
 ## Più interessanti oggi
-- [cisco-ai-defense/defenseclaw](https://github.com/cisco-ai-defense/defenseclaw)
-  - Governance di sicurezza firmata Cisco per agenti di coding AI e runtime agentici: analizza le capacità prima dell'uso, ispeziona il traffico a runtime ed esporta evidenze di audit, già oltre 900 stelle.
-- [DimitriFourny/fast-decomp](https://github.com/DimitriFourny/fast-decomp)
-  - Decompilatore statico x86-64 in Rust per PE ed ELF, nato a fine novembre e già oltre 500 stelle: decompila programmi interi centinaia di volte più in fretta di Ghidra in modalità headless.
-- [aws-samples/sample-incident-response-agent](https://github.com/aws-samples/sample-incident-response-agent)
-  - Agente AI di AWS in sola lettura e con l'analista nel ciclo che fa il triage di sospetti eventi di sicurezza su AWS, separa fatti e ipotesi e mappa i risultati su Threat Technique Catalog e ATT&CK.
+- [SAP/cloud-active-defense](https://github.com/SAP/cloud-active-defense)
+  - SAP porta la deception direttamente dentro le applicazioni cloud: decoy e trappole nel traffico applicativo per rilevare chi attacca prima che arrivi ai dati, con commit fino a questa settimana.
+- [w00tzenheimer/d810-ng](https://github.com/w00tzenheimer/d810-ng)
+  - Versione rinnovata, testata e ottimizzata del celebre plugin D-810 per IDA Pro: deoffusca il codice al momento della decompilazione ed è in sviluppo attivo.
+- [HalaAli198/ModelShield](https://github.com/HalaAli198/ModelShield)
+  - Rileva a runtime modelli ML malevoli collegando via eBPF le syscall alle singole operazioni del modello: un tassello difensivo concreto per la supply chain AI.
 
 <a id="archive"></a>
 
@@ -44,6 +44,7 @@ Testo completo: [digests/2026/12/2026-12-04.md](digests/2026/12/2026-12-04.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-05 | [digests/2026/12/2026-12-05.md](digests/2026/12/2026-12-05.md) |
 | 2026-12-04 | [digests/2026/12/2026-12-04.md](digests/2026/12/2026-12-04.md) |
 | 2026-12-03 | [digests/2026/12/2026-12-03.md](digests/2026/12/2026-12-03.md) |
 | 2026-12-02 | [digests/2026/12/2026-12-02.md](digests/2026/12/2026-12-02.md) |
