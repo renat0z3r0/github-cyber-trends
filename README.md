@@ -20,17 +20,17 @@ Sparse categories are kept visible and tagged *(few valid results today)*.
 
 Content license: [CC BY 4.0](LICENSE).
 
-## Latest digest (2026-12-05)
+## Latest digest (2026-12-06)
 
-Full text: [digests/2026/12/2026-12-05.md](digests/2026/12/2026-12-05.md)
+Full text: [digests/2026/12/2026-12-06.md](digests/2026/12/2026-12-06.md)
 
 ## Top picks today
-- [SAP/cloud-active-defense](https://github.com/SAP/cloud-active-defense)
-  - SAP's active-defense layer brings deception straight into cloud applications, planting decoys in application traffic to catch attackers before they reach data, with commits as recent as this week.
-- [w00tzenheimer/d810-ng](https://github.com/w00tzenheimer/d810-ng)
-  - A refreshed, tested and optimized take on the well-known D-810 IDA Pro plugin that deobfuscates code at decompilation time and is under active development.
-- [HalaAli198/ModelShield](https://github.com/HalaAli198/ModelShield)
-  - Detects malicious ML models at runtime by attributing eBPF-traced syscalls to individual model operations, a concrete defensive building block for the AI supply chain.
+- [denoland/clawpatrol](https://github.com/denoland/clawpatrol)
+  - The Deno team ships a security firewall for AI agents that passed 1,100 stars in a few months, a concrete control on the agent perimeter.
+- [Brandon7CC/mac-monitor](https://github.com/Brandon7CC/mac-monitor)
+  - A ProcMon for macOS built on Endpoint Security, with network flows and XProtect scans, valuable for triaging Mac malware that open tools still under-cover.
+- [suzuki-shunsuke/pinact](https://github.com/suzuki-shunsuke/pinact)
+  - Pins GitHub Actions to commit SHAs and verifies version annotations, the simplest defence against supply-chain attacks on CI pipelines.
 
 ---
 
@@ -52,17 +52,17 @@ Le categorie con pochi risultati validi restano visibili e sono segnalate con *(
 
 Licenza dei contenuti: [CC BY 4.0](LICENSE).
 
-## Ultimo digest (2026-12-05)
+## Ultimo digest (2026-12-06)
 
-Testo completo: [digests/2026/12/2026-12-05.md](digests/2026/12/2026-12-05.md)
+Testo completo: [digests/2026/12/2026-12-06.md](digests/2026/12/2026-12-06.md)
 
 ## Più interessanti oggi
-- [SAP/cloud-active-defense](https://github.com/SAP/cloud-active-defense)
-  - SAP porta la deception direttamente dentro le applicazioni cloud: decoy e trappole nel traffico applicativo per rilevare chi attacca prima che arrivi ai dati, con commit fino a questa settimana.
-- [w00tzenheimer/d810-ng](https://github.com/w00tzenheimer/d810-ng)
-  - Versione rinnovata, testata e ottimizzata del celebre plugin D-810 per IDA Pro: deoffusca il codice al momento della decompilazione ed è in sviluppo attivo.
-- [HalaAli198/ModelShield](https://github.com/HalaAli198/ModelShield)
-  - Rileva a runtime modelli ML malevoli collegando via eBPF le syscall alle singole operazioni del modello: un tassello difensivo concreto per la supply chain AI.
+- [denoland/clawpatrol](https://github.com/denoland/clawpatrol)
+  - Il team Deno rilascia un firewall di sicurezza per agenti AI, oltre 1.100 stelle in pochi mesi: un controllo concreto sul perimetro degli agenti che ogni CISO sta cercando.
+- [Brandon7CC/mac-monitor](https://github.com/Brandon7CC/mac-monitor)
+  - Un "ProcMon per macOS" basato su Endpoint Security, con flussi di rete e scansioni XProtect, prezioso per il triage di malware Mac ancora poco coperto dagli strumenti open.
+- [suzuki-shunsuke/pinact](https://github.com/suzuki-shunsuke/pinact)
+  - Fissa le GitHub Actions agli hash dei commit e ne verifica le annotazioni, la difesa più semplice contro gli attacchi supply-chain alle pipeline CI.
 
 <a id="archive"></a>
 
@@ -70,6 +70,7 @@ Testo completo: [digests/2026/12/2026-12-05.md](digests/2026/12/2026-12-05.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-06 | [digests/2026/12/2026-12-06.md](digests/2026/12/2026-12-06.md) |
 | 2026-12-05 | [digests/2026/12/2026-12-05.md](digests/2026/12/2026-12-05.md) |
 | 2026-12-04 | [digests/2026/12/2026-12-04.md](digests/2026/12/2026-12-04.md) |
 | 2026-12-03 | [digests/2026/12/2026-12-03.md](digests/2026/12/2026-12-03.md) |
