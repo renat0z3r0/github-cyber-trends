@@ -8,17 +8,17 @@ layout: home
 
 A daily curated digest of new, actively maintained open-source cybersecurity repositories, across 15 categories.
 
-## Latest digest (2026-12-07)
+## Latest digest (2026-12-08)
 
-Full text: [digests/2026/12/2026-12-07.md](digests/2026/12/2026-12-07.md)
+Full text: [digests/2026/12/2026-12-08.md](digests/2026/12/2026-12-08.md)
 
 ## Top picks today
-- [open-web-security/open-suite](https://github.com/open-web-security/open-suite)
-  - An open-source Burp-style suite (proxy, Repeater, Intruder, Collaborator) with a built-in ZAP scanner that passed 2,200 stars in seven weeks.
-- [muchdogesec/txt2stix](https://github.com/muchdogesec/txt2stix)
-  - Turns plain-text reports into STIX 2.1 bundles with IoCs, TTPs and their relationships, feeding TIPs without manual work.
-- [thinkst/canarytokens-docker](https://github.com/thinkst/canarytokens-docker)
-  - Lets you self-host Thinkst Canarytokens, low-cost deception with high-fidelity alerts on unauthorized access.
+- [flowsint/flowsint](https://github.com/flowsint/flowsint)
+  - An open-source graph-based investigation platform with over 10,000 stars and active development, a modern Maltego alternative for OSINT and CTI.
+- [anthropics/honeytokens](https://github.com/anthropics/honeytokens)
+  - Anthropic's reference honeytoken implementation using inference hooks, bringing deception to LLM systems to catch exfiltration and abuse.
+- [Gyoonus/deoptfuscator](https://github.com/Gyoonus/deoptfuscator)
+  - Removes opaque predicates from Android apps with a proof for each removal and an MCP server for agents, useful when analysing obfuscated mobile malware.
 
 ---
 
@@ -26,17 +26,17 @@ Full text: [digests/2026/12/2026-12-07.md](digests/2026/12/2026-12-07.md)
 
 Digest quotidiano e curato di repository open source di cybersecurity, nuovi e attivamente mantenuti, in 15 categorie.
 
-## Ultimo digest (2026-12-07)
+## Ultimo digest (2026-12-08)
 
-Testo completo: [digests/2026/12/2026-12-07.md](digests/2026/12/2026-12-07.md)
+Testo completo: [digests/2026/12/2026-12-08.md](digests/2026/12/2026-12-08.md)
 
 ## Più interessanti oggi
-- [open-web-security/open-suite](https://github.com/open-web-security/open-suite)
-  - Una suite open source tipo Burp (proxy, Repeater, Intruder, Collaborator) con scanner ZAP integrato, già oltre 2.200 stelle in sette settimane.
-- [muchdogesec/txt2stix](https://github.com/muchdogesec/txt2stix)
-  - Trasforma report testuali in bundle STIX 2.1 con IoC, TTP e relazioni: utile per alimentare TIP e MISP senza lavoro manuale.
-- [thinkst/canarytokens-docker](https://github.com/thinkst/canarytokens-docker)
-  - Permette di ospitare in casa i Canarytokens di Thinkst, deception a basso costo con allarmi ad alta fedeltà sugli accessi indebiti.
+- [flowsint/flowsint](https://github.com/flowsint/flowsint)
+  - Piattaforma open source di investigazione a grafo per analisti, oltre 10.000 stelle e sviluppo attivo: un'alternativa moderna a Maltego per OSINT e CTI.
+- [anthropics/honeytokens](https://github.com/anthropics/honeytokens)
+  - Implementazione di riferimento di Anthropic per honeytoken via inference hook, deception applicata ai sistemi LLM per scoprire esfiltrazioni e abusi.
+- [Gyoonus/deoptfuscator](https://github.com/Gyoonus/deoptfuscator)
+  - Rimuove gli opaque predicate dalle app Android con una prova per ogni rimozione e un server MCP per agenti, utile nell'analisi di malware mobile offuscato.
 
 <a id="archive"></a>
 
@@ -44,6 +44,7 @@ Testo completo: [digests/2026/12/2026-12-07.md](digests/2026/12/2026-12-07.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-08 | [digests/2026/12/2026-12-08.md](digests/2026/12/2026-12-08.md) |
 | 2026-12-07 | [digests/2026/12/2026-12-07.md](digests/2026/12/2026-12-07.md) |
 | 2026-12-06 | [digests/2026/12/2026-12-06.md](digests/2026/12/2026-12-06.md) |
 | 2026-12-05 | [digests/2026/12/2026-12-05.md](digests/2026/12/2026-12-05.md) |
