@@ -8,17 +8,17 @@ layout: home
 
 A daily curated digest of new, actively maintained open-source cybersecurity repositories, across 15 categories.
 
-## Latest digest (2026-12-08)
+## Latest digest (2026-12-09)
 
-Full text: [digests/2026/12/2026-12-08.md](digests/2026/12/2026-12-08.md)
+Full text: [digests/2026/12/2026-12-09.md](digests/2026/12/2026-12-09.md)
 
 ## Top picks today
-- [flowsint/flowsint](https://github.com/flowsint/flowsint)
-  - An open-source graph-based investigation platform with over 10,000 stars and active development, a modern Maltego alternative for OSINT and CTI.
-- [anthropics/honeytokens](https://github.com/anthropics/honeytokens)
-  - Anthropic's reference honeytoken implementation using inference hooks, bringing deception to LLM systems to catch exfiltration and abuse.
-- [Gyoonus/deoptfuscator](https://github.com/Gyoonus/deoptfuscator)
-  - Removes opaque predicates from Android apps with a proof for each removal and an MCP server for agents, useful when analysing obfuscated mobile malware.
+- [sai2fast/zword](https://github.com/sai2fast/zword)
+  - Rust reverse engineering engine with an MCP server that decompiles whole binaries for AI agents, every answer backed by the original bytes; over 1,700 stars in two days.
+- [Cisco-Talos/DECEIVE](https://github.com/Cisco-Talos/DECEIVE)
+  - Cisco Talos high-interaction honeypot where an LLM simulates the whole system, making deception realistic without hand-building the environment.
+- [soimy/c3rb3r-rescue](https://github.com/soimy/c3rb3r-rescue)
+  - Evidence-based procedure to recover Synology NAS hit by C3RB3R ransomware, from evidence preservation to RAM key recovery.
 
 ---
 
@@ -26,17 +26,17 @@ Full text: [digests/2026/12/2026-12-08.md](digests/2026/12/2026-12-08.md)
 
 Digest quotidiano e curato di repository open source di cybersecurity, nuovi e attivamente mantenuti, in 15 categorie.
 
-## Ultimo digest (2026-12-08)
+## Ultimo digest (2026-12-09)
 
-Testo completo: [digests/2026/12/2026-12-08.md](digests/2026/12/2026-12-08.md)
+Testo completo: [digests/2026/12/2026-12-09.md](digests/2026/12/2026-12-09.md)
 
 ## Più interessanti oggi
-- [flowsint/flowsint](https://github.com/flowsint/flowsint)
-  - Piattaforma open source di investigazione a grafo per analisti, oltre 10.000 stelle e sviluppo attivo: un'alternativa moderna a Maltego per OSINT e CTI.
-- [anthropics/honeytokens](https://github.com/anthropics/honeytokens)
-  - Implementazione di riferimento di Anthropic per honeytoken via inference hook, deception applicata ai sistemi LLM per scoprire esfiltrazioni e abusi.
-- [Gyoonus/deoptfuscator](https://github.com/Gyoonus/deoptfuscator)
-  - Rimuove gli opaque predicate dalle app Android con una prova per ogni rimozione e un server MCP per agenti, utile nell'analisi di malware mobile offuscato.
+- [sai2fast/zword](https://github.com/sai2fast/zword)
+  - Motore di reverse engineering in Rust con server MCP che decompila interi binari per agenti AI, con ogni risposta ancorata ai byte originali: oltre 1.700 stelle in due giorni.
+- [Cisco-Talos/DECEIVE](https://github.com/Cisco-Talos/DECEIVE)
+  - Honeypot ad alta interazione di Cisco Talos in cui un LLM simula l'intero sistema, deception più realistica senza costruire a mano l'ambiente.
+- [soimy/c3rb3r-rescue](https://github.com/soimy/c3rb3r-rescue)
+  - Procedura basata sulle evidenze per recuperare NAS Synology colpiti dal ransomware C3RB3R, dalla conservazione delle prove al recupero della chiave in RAM.
 
 <a id="archive"></a>
 
@@ -44,6 +44,7 @@ Testo completo: [digests/2026/12/2026-12-08.md](digests/2026/12/2026-12-08.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-09 | [digests/2026/12/2026-12-09.md](digests/2026/12/2026-12-09.md) |
 | 2026-12-08 | [digests/2026/12/2026-12-08.md](digests/2026/12/2026-12-08.md) |
 | 2026-12-07 | [digests/2026/12/2026-12-07.md](digests/2026/12/2026-12-07.md) |
 | 2026-12-06 | [digests/2026/12/2026-12-06.md](digests/2026/12/2026-12-06.md) |
