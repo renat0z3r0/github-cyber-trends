@@ -20,17 +20,17 @@ Sparse categories are kept visible and tagged *(few valid results today)*.
 
 Content license: [CC BY 4.0](LICENSE).
 
-## Latest digest (2026-12-09)
+## Latest digest (2026-12-10)
 
-Full text: [digests/2026/12/2026-12-09.md](digests/2026/12/2026-12-09.md)
+Full text: [digests/2026/12/2026-12-10.md](digests/2026/12/2026-12-10.md)
 
 ## Top picks today
-- [sai2fast/zword](https://github.com/sai2fast/zword)
-  - Rust reverse engineering engine with an MCP server that decompiles whole binaries for AI agents, every answer backed by the original bytes; over 1,700 stars in two days.
-- [Cisco-Talos/DECEIVE](https://github.com/Cisco-Talos/DECEIVE)
-  - Cisco Talos high-interaction honeypot where an LLM simulates the whole system, making deception realistic without hand-building the environment.
-- [soimy/c3rb3r-rescue](https://github.com/soimy/c3rb3r-rescue)
-  - Evidence-based procedure to recover Synology NAS hit by C3RB3R ransomware, from evidence preservation to RAM key recovery.
+- [cantrepro/ghostscan](https://github.com/cantrepro/ghostscan)
+  - Rust Linux scanner that exposes hidden rootkits, eBPF tricks and ghost processes, useful for hunting and triage on compromised servers.
+- [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)
+  - NVIDIA framework that evaluates AI agent skills and plugins with quality gates and security scanning, a concrete control on the agent supply chain.
+- [center-for-threat-informed-defense/sightings_ecosystem](https://github.com/center-for-threat-informed-defense/sightings_ecosystem)
+  - The CTID project shows which ATT&CK techniques adversaries actually use in the wild, to prioritise detections and defences.
 
 ---
 
@@ -52,17 +52,17 @@ Le categorie con pochi risultati validi restano visibili e sono segnalate con *(
 
 Licenza dei contenuti: [CC BY 4.0](LICENSE).
 
-## Ultimo digest (2026-12-09)
+## Ultimo digest (2026-12-10)
 
-Testo completo: [digests/2026/12/2026-12-09.md](digests/2026/12/2026-12-09.md)
+Testo completo: [digests/2026/12/2026-12-10.md](digests/2026/12/2026-12-10.md)
 
 ## Più interessanti oggi
-- [sai2fast/zword](https://github.com/sai2fast/zword)
-  - Motore di reverse engineering in Rust con server MCP che decompila interi binari per agenti AI, con ogni risposta ancorata ai byte originali: oltre 1.700 stelle in due giorni.
-- [Cisco-Talos/DECEIVE](https://github.com/Cisco-Talos/DECEIVE)
-  - Honeypot ad alta interazione di Cisco Talos in cui un LLM simula l'intero sistema, deception più realistica senza costruire a mano l'ambiente.
-- [soimy/c3rb3r-rescue](https://github.com/soimy/c3rb3r-rescue)
-  - Procedura basata sulle evidenze per recuperare NAS Synology colpiti dal ransomware C3RB3R, dalla conservazione delle prove al recupero della chiave in RAM.
+- [cantrepro/ghostscan](https://github.com/cantrepro/ghostscan)
+  - Scanner Linux in Rust che smaschera rootkit nascosti, trucchi eBPF e processi fantasma: utile per hunting e triage su server compromessi.
+- [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)
+  - Framework di NVIDIA che valuta skill e plugin per agenti AI con quality gate e scansione di sicurezza, un controllo concreto sulla supply chain degli agenti.
+- [center-for-threat-informed-defense/sightings_ecosystem](https://github.com/center-for-threat-informed-defense/sightings_ecosystem)
+  - Il progetto del CTID mostra quali tecniche ATT&CK gli avversari usano davvero sul campo, per dare priorità a detection e difese.
 
 <a id="archive"></a>
 
@@ -70,6 +70,7 @@ Testo completo: [digests/2026/12/2026-12-09.md](digests/2026/12/2026-12-09.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-10 | [digests/2026/12/2026-12-10.md](digests/2026/12/2026-12-10.md) |
 | 2026-12-09 | [digests/2026/12/2026-12-09.md](digests/2026/12/2026-12-09.md) |
 | 2026-12-08 | [digests/2026/12/2026-12-08.md](digests/2026/12/2026-12-08.md) |
 | 2026-12-07 | [digests/2026/12/2026-12-07.md](digests/2026/12/2026-12-07.md) |
