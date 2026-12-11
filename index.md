@@ -8,17 +8,17 @@ layout: home
 
 A daily curated digest of new, actively maintained open-source cybersecurity repositories, across 15 categories.
 
-## Latest digest (2026-12-10)
+## Latest digest (2026-12-11)
 
-Full text: [digests/2026/12/2026-12-10.md](digests/2026/12/2026-12-10.md)
+Full text: [digests/2026/12/2026-12-11.md](digests/2026/12/2026-12-11.md)
 
 ## Top picks today
-- [cantrepro/ghostscan](https://github.com/cantrepro/ghostscan)
-  - Rust Linux scanner that exposes hidden rootkits, eBPF tricks and ghost processes, useful for hunting and triage on compromised servers.
-- [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)
-  - NVIDIA framework that evaluates AI agent skills and plugins with quality gates and security scanning, a concrete control on the agent supply chain.
-- [center-for-threat-informed-defense/sightings_ecosystem](https://github.com/center-for-threat-informed-defense/sightings_ecosystem)
-  - The CTID project shows which ATT&CK techniques adversaries actually use in the wild, to prioritise detections and defences.
+- [xqtrai/irtex](https://github.com/xqtrai/irtex)
+  - Offline web-log triage that isolates the few requests that matter among millions, built for attacks driven by AI agents.
+- [OWASP/www-project-spvs](https://github.com/OWASP/www-project-spvs)
+  - OWASP standard to verify CI/CD and AI pipeline security, a measurable checklist that also helps with NIS2.
+- [therandomsecurityguy/aperture](https://github.com/therandomsecurityguy/aperture)
+  - Security observability for AI agents with observe-then-enforce governance, new and already gaining traction.
 
 ---
 
@@ -26,17 +26,17 @@ Full text: [digests/2026/12/2026-12-10.md](digests/2026/12/2026-12-10.md)
 
 Digest quotidiano e curato di repository open source di cybersecurity, nuovi e attivamente mantenuti, in 15 categorie.
 
-## Ultimo digest (2026-12-10)
+## Ultimo digest (2026-12-11)
 
-Testo completo: [digests/2026/12/2026-12-10.md](digests/2026/12/2026-12-10.md)
+Testo completo: [digests/2026/12/2026-12-11.md](digests/2026/12/2026-12-11.md)
 
 ## Più interessanti oggi
-- [cantrepro/ghostscan](https://github.com/cantrepro/ghostscan)
-  - Scanner Linux in Rust che smaschera rootkit nascosti, trucchi eBPF e processi fantasma: utile per hunting e triage su server compromessi.
-- [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)
-  - Framework di NVIDIA che valuta skill e plugin per agenti AI con quality gate e scansione di sicurezza, un controllo concreto sulla supply chain degli agenti.
-- [center-for-threat-informed-defense/sightings_ecosystem](https://github.com/center-for-threat-informed-defense/sightings_ecosystem)
-  - Il progetto del CTID mostra quali tecniche ATT&CK gli avversari usano davvero sul campo, per dare priorità a detection e difese.
+- [xqtrai/irtex](https://github.com/xqtrai/irtex)
+  - Triage offline dei log web che isola le poche richieste rilevanti tra milioni, pensato per gli attacchi condotti da agenti AI.
+- [OWASP/www-project-spvs](https://github.com/OWASP/www-project-spvs)
+  - Standard OWASP per verificare la sicurezza delle pipeline CI/CD e AI, utile come checklist misurabile anche in ottica NIS2.
+- [therandomsecurityguy/aperture](https://github.com/therandomsecurityguy/aperture)
+  - Osservabilità di sicurezza per agenti AI con governance prima in osservazione e poi in enforcement, nuova e già in crescita.
 
 <a id="archive"></a>
 
@@ -44,6 +44,7 @@ Testo completo: [digests/2026/12/2026-12-10.md](digests/2026/12/2026-12-10.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-11 | [digests/2026/12/2026-12-11.md](digests/2026/12/2026-12-11.md) |
 | 2026-12-10 | [digests/2026/12/2026-12-10.md](digests/2026/12/2026-12-10.md) |
 | 2026-12-09 | [digests/2026/12/2026-12-09.md](digests/2026/12/2026-12-09.md) |
 | 2026-12-08 | [digests/2026/12/2026-12-08.md](digests/2026/12/2026-12-08.md) |
