@@ -20,17 +20,17 @@ Sparse categories are kept visible and tagged *(few valid results today)*.
 
 Content license: [CC BY 4.0](LICENSE).
 
-## Latest digest (2026-12-11)
+## Latest digest (2026-12-12)
 
-Full text: [digests/2026/12/2026-12-11.md](digests/2026/12/2026-12-11.md)
+Full text: [digests/2026/12/2026-12-12.md](digests/2026/12/2026-12-12.md)
 
 ## Top picks today
-- [xqtrai/irtex](https://github.com/xqtrai/irtex)
-  - Offline web-log triage that isolates the few requests that matter among millions, built for attacks driven by AI agents.
-- [OWASP/www-project-spvs](https://github.com/OWASP/www-project-spvs)
-  - OWASP standard to verify CI/CD and AI pipeline security, a measurable checklist that also helps with NIS2.
-- [therandomsecurityguy/aperture](https://github.com/therandomsecurityguy/aperture)
-  - Security observability for AI agents with observe-then-enforce governance, new and already gaining traction.
+- [provos/ironcurtain](https://github.com/provos/ironcurtain)
+  - Secure runtime for autonomous AI agents by Niels Provos, with policies written in plain English: practical governance for MCP-driven agents.
+- [1Password/1password-secops-detections](https://github.com/1Password/1password-secops-detections)
+  - Official 1Password Sigma rules, ready to load into a SIEM to monitor an enterprise password manager.
+- [valystrum/Valystrum-NemesIIS-Hunt](https://github.com/valystrum/Valystrum-NemesIIS-Hunt)
+  - Read-only hunt script to quickly check IIS/ASP.NET servers exposed to the NemesIIS pre-auth RCE.
 
 ---
 
@@ -52,17 +52,17 @@ Le categorie con pochi risultati validi restano visibili e sono segnalate con *(
 
 Licenza dei contenuti: [CC BY 4.0](LICENSE).
 
-## Ultimo digest (2026-12-11)
+## Ultimo digest (2026-12-12)
 
-Testo completo: [digests/2026/12/2026-12-11.md](digests/2026/12/2026-12-11.md)
+Testo completo: [digests/2026/12/2026-12-12.md](digests/2026/12/2026-12-12.md)
 
 ## Più interessanti oggi
-- [xqtrai/irtex](https://github.com/xqtrai/irtex)
-  - Triage offline dei log web che isola le poche richieste rilevanti tra milioni, pensato per gli attacchi condotti da agenti AI.
-- [OWASP/www-project-spvs](https://github.com/OWASP/www-project-spvs)
-  - Standard OWASP per verificare la sicurezza delle pipeline CI/CD e AI, utile come checklist misurabile anche in ottica NIS2.
-- [therandomsecurityguy/aperture](https://github.com/therandomsecurityguy/aperture)
-  - Osservabilità di sicurezza per agenti AI con governance prima in osservazione e poi in enforcement, nuova e già in crescita.
+- [provos/ironcurtain](https://github.com/provos/ironcurtain)
+  - Runtime sicuro per agenti AI autonomi di Niels Provos, con policy scritte in linguaggio naturale: governance concreta per agenti con MCP.
+- [1Password/1password-secops-detections](https://github.com/1Password/1password-secops-detections)
+  - Regole Sigma ufficiali di 1Password, pronte da importare nel SIEM per monitorare un password manager aziendale.
+- [valystrum/Valystrum-NemesIIS-Hunt](https://github.com/valystrum/Valystrum-NemesIIS-Hunt)
+  - Script di hunting in sola lettura per verificare subito i server IIS/ASP.NET esposti alla RCE NemesIIS.
 
 <a id="archive"></a>
 
@@ -70,6 +70,7 @@ Testo completo: [digests/2026/12/2026-12-11.md](digests/2026/12/2026-12-11.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-12 | [digests/2026/12/2026-12-12.md](digests/2026/12/2026-12-12.md) |
 | 2026-12-11 | [digests/2026/12/2026-12-11.md](digests/2026/12/2026-12-11.md) |
 | 2026-12-10 | [digests/2026/12/2026-12-10.md](digests/2026/12/2026-12-10.md) |
 | 2026-12-09 | [digests/2026/12/2026-12-09.md](digests/2026/12/2026-12-09.md) |
