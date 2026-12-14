@@ -20,17 +20,17 @@ Sparse categories are kept visible and tagged *(few valid results today)*.
 
 Content license: [CC BY 4.0](LICENSE).
 
-## Latest digest (2026-12-13)
+## Latest digest (2026-12-14)
 
-Full text: [digests/2026/12/2026-12-13.md](digests/2026/12/2026-12-13.md)
+Full text: [digests/2026/12/2026-12-14.md](digests/2026/12/2026-12-14.md)
 
 ## Top picks today
-- [x86rc/vmp-lazy-unpack](https://github.com/x86rc/vmp-lazy-unpack)
-  - Emulation-based unpacker and import resolver for VMProtect 3.x binaries: speeds up analysis of protected malware and is growing fast.
-- [YoussefCherkaoui/wazuh-dora-dashboard](https://github.com/YoussefCherkaoui/wazuh-dora-dashboard)
-  - Wazuh dashboard that collects DORA technical evidence, immediately useful for audits and reporting in the financial sector.
-- [Coff0xc/agentharbor](https://github.com/Coff0xc/agentharbor)
-  - Modern honeypot that also emulates MCP servers and fake OpenAI APIs with planted credentials: deception aimed at AI-driven attacks.
+- [CSIRTKNF/CTI](https://github.com/CSIRTKNF/CTI)
+  - Official IOC and analysis feed from CSIRT KNF, the Polish financial-sector CSIRT: a primary source that fits a DORA context.
+- [countercraftsecurity/dechaff](https://github.com/countercraftsecurity/dechaff)
+  - From deception vendor CounterCraft, it detects and strips the anti-AI tricks malware uses to mislead LLM-based analysts.
+- [tingon11/WebSnex](https://github.com/tingon11/WebSnex)
+  - Forensic web-page acquisition sealed with SHA-256 hashes and RFC 3161 timestamps, with an Italian interface too.
 
 ---
 
@@ -52,17 +52,17 @@ Le categorie con pochi risultati validi restano visibili e sono segnalate con *(
 
 Licenza dei contenuti: [CC BY 4.0](LICENSE).
 
-## Ultimo digest (2026-12-13)
+## Ultimo digest (2026-12-14)
 
-Testo completo: [digests/2026/12/2026-12-13.md](digests/2026/12/2026-12-13.md)
+Testo completo: [digests/2026/12/2026-12-14.md](digests/2026/12/2026-12-14.md)
 
 ## Più interessanti oggi
-- [x86rc/vmp-lazy-unpack](https://github.com/x86rc/vmp-lazy-unpack)
-  - Unpacker per emulazione di binari VMProtect 3.x con risoluzione degli import: accelera l'analisi di malware protetti, in forte crescita (769 stelle in due mesi).
-- [YoussefCherkaoui/wazuh-dora-dashboard](https://github.com/YoussefCherkaoui/wazuh-dora-dashboard)
-  - Dashboard Wazuh che raccoglie evidenze tecniche per DORA: utile subito per audit e reporting nel settore finanziario.
-- [Coff0xc/agentharbor](https://github.com/Coff0xc/agentharbor)
-  - Honeypot moderno che simula anche server MCP e API OpenAI finte con credenziali esca: deception mirata agli attacchi AI-driven.
+- [CSIRTKNF/CTI](https://github.com/CSIRTKNF/CTI)
+  - Feed ufficiale di IOC e analisi del CSIRT KNF (settore finanziario polacco): fonte primaria utile per il contesto DORA.
+- [countercraftsecurity/dechaff](https://github.com/countercraftsecurity/dechaff)
+  - Dal vendor di deception CounterCraft, rileva e rimuove i trucchi anti-AI nei malware pensati per ingannare gli analisti LLM.
+- [tingon11/WebSnex](https://github.com/tingon11/WebSnex)
+  - Acquisizione forense di pagine web con hash SHA-256 e marca temporale RFC 3161, con interfaccia anche in italiano.
 
 <a id="archive"></a>
 
@@ -70,6 +70,7 @@ Testo completo: [digests/2026/12/2026-12-13.md](digests/2026/12/2026-12-13.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-14 | [digests/2026/12/2026-12-14.md](digests/2026/12/2026-12-14.md) |
 | 2026-12-13 | [digests/2026/12/2026-12-13.md](digests/2026/12/2026-12-13.md) |
 | 2026-12-12 | [digests/2026/12/2026-12-12.md](digests/2026/12/2026-12-12.md) |
 | 2026-12-11 | [digests/2026/12/2026-12-11.md](digests/2026/12/2026-12-11.md) |
