@@ -8,17 +8,17 @@ layout: home
 
 A daily curated digest of new, actively maintained open-source cybersecurity repositories, across 15 categories.
 
-## Latest digest (2026-12-14)
+## Latest digest (2026-12-15)
 
-Full text: [digests/2026/12/2026-12-14.md](digests/2026/12/2026-12-14.md)
+Full text: [digests/2026/12/2026-12-15.md](digests/2026/12/2026-12-15.md)
 
 ## Top picks today
-- [CSIRTKNF/CTI](https://github.com/CSIRTKNF/CTI)
-  - Official IOC and analysis feed from CSIRT KNF, the Polish financial-sector CSIRT: a primary source that fits a DORA context.
-- [countercraftsecurity/dechaff](https://github.com/countercraftsecurity/dechaff)
-  - From deception vendor CounterCraft, it detects and strips the anti-AI tricks malware uses to mislead LLM-based analysts.
-- [tingon11/WebSnex](https://github.com/tingon11/WebSnex)
-  - Forensic web-page acquisition sealed with SHA-256 hashes and RFC 3161 timestamps, with an Italian interface too.
+- [vladimirrott/apts-conformance](https://github.com/vladimirrott/apts-conformance)
+  - Executable tests that check AI pentest agents against the new OWASP APTS standard, useful for vetting autonomous-pentest vendors.
+- [Quattro-Labs/sqan](https://github.com/Quattro-Labs/sqan)
+  - Post-quantum crypto inventory with CBOM output, a concrete starting point for DORA and NIS2 cryptography requirements.
+- [lasso-security/wagyu](https://github.com/lasso-security/wagyu)
+  - From vendor Lasso Security, a scanner for Workload Authorization Grant servers used by agent workloads, with a vulnerable training lab.
 
 ---
 
@@ -26,17 +26,17 @@ Full text: [digests/2026/12/2026-12-14.md](digests/2026/12/2026-12-14.md)
 
 Digest quotidiano e curato di repository open source di cybersecurity, nuovi e attivamente mantenuti, in 15 categorie.
 
-## Ultimo digest (2026-12-14)
+## Ultimo digest (2026-12-15)
 
-Testo completo: [digests/2026/12/2026-12-14.md](digests/2026/12/2026-12-14.md)
+Testo completo: [digests/2026/12/2026-12-15.md](digests/2026/12/2026-12-15.md)
 
 ## Più interessanti oggi
-- [CSIRTKNF/CTI](https://github.com/CSIRTKNF/CTI)
-  - Feed ufficiale di IOC e analisi del CSIRT KNF (settore finanziario polacco): fonte primaria utile per il contesto DORA.
-- [countercraftsecurity/dechaff](https://github.com/countercraftsecurity/dechaff)
-  - Dal vendor di deception CounterCraft, rileva e rimuove i trucchi anti-AI nei malware pensati per ingannare gli analisti LLM.
-- [tingon11/WebSnex](https://github.com/tingon11/WebSnex)
-  - Acquisizione forense di pagine web con hash SHA-256 e marca temporale RFC 3161, con interfaccia anche in italiano.
+- [vladimirrott/apts-conformance](https://github.com/vladimirrott/apts-conformance)
+  - Test eseguibili per verificare gli agenti di pentest AI rispetto al nuovo standard OWASP APTS: utile per valutare fornitori di pentest autonomo.
+- [Quattro-Labs/sqan](https://github.com/Quattro-Labs/sqan)
+  - Inventario crittografico post-quantum con output CBOM: base concreta per i requisiti crittografici di DORA e NIS2.
+- [lasso-security/wagyu](https://github.com/lasso-security/wagyu)
+  - Dal vendor Lasso Security, scanner per i server di autorizzazione WAG dei workload agentici, con laboratorio vulnerabile per esercitarsi.
 
 <a id="archive"></a>
 
@@ -44,6 +44,7 @@ Testo completo: [digests/2026/12/2026-12-14.md](digests/2026/12/2026-12-14.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-15 | [digests/2026/12/2026-12-15.md](digests/2026/12/2026-12-15.md) |
 | 2026-12-14 | [digests/2026/12/2026-12-14.md](digests/2026/12/2026-12-14.md) |
 | 2026-12-13 | [digests/2026/12/2026-12-13.md](digests/2026/12/2026-12-13.md) |
 | 2026-12-12 | [digests/2026/12/2026-12-12.md](digests/2026/12/2026-12-12.md) |
