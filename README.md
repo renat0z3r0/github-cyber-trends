@@ -20,17 +20,17 @@ Sparse categories are kept visible and tagged *(few valid results today)*.
 
 Content license: [CC BY 4.0](LICENSE).
 
-## Latest digest (2026-12-15)
+## Latest digest (2026-12-16)
 
-Full text: [digests/2026/12/2026-12-15.md](digests/2026/12/2026-12-15.md)
+Full text: [digests/2026/12/2026-12-16.md](digests/2026/12/2026-12-16.md)
 
 ## Top picks today
-- [vladimirrott/apts-conformance](https://github.com/vladimirrott/apts-conformance)
-  - Executable tests that check AI pentest agents against the new OWASP APTS standard, useful for vetting autonomous-pentest vendors.
-- [Quattro-Labs/sqan](https://github.com/Quattro-Labs/sqan)
-  - Post-quantum crypto inventory with CBOM output, a concrete starting point for DORA and NIS2 cryptography requirements.
-- [lasso-security/wagyu](https://github.com/lasso-security/wagyu)
-  - From vendor Lasso Security, a scanner for Workload Authorization Grant servers used by agent workloads, with a vulnerable training lab.
+- [alpkeskin/mosint](https://github.com/alpkeskin/mosint)
+  - The classic email OSINT tool rebuilt as an evidence graph with cited sources and breach and infostealer exposure, built for AI agents too.
+- [grisutheguru/nemesiis-iocs](https://github.com/grisutheguru/nemesiis-iocs)
+  - Consolidated public IOCs and defensive rules for NemesIIS (CVE-2026-142748) with per-indicator sources, ready for hunting on IIS servers.
+- [ndom91/AgentPot](https://github.com/ndom91/AgentPot)
+  - Deception for the agent era: decoy support bots, model APIs and MCP servers that record whoever probes them.
 
 ---
 
@@ -52,17 +52,17 @@ Le categorie con pochi risultati validi restano visibili e sono segnalate con *(
 
 Licenza dei contenuti: [CC BY 4.0](LICENSE).
 
-## Ultimo digest (2026-12-15)
+## Ultimo digest (2026-12-16)
 
-Testo completo: [digests/2026/12/2026-12-15.md](digests/2026/12/2026-12-15.md)
+Testo completo: [digests/2026/12/2026-12-16.md](digests/2026/12/2026-12-16.md)
 
 ## Più interessanti oggi
-- [vladimirrott/apts-conformance](https://github.com/vladimirrott/apts-conformance)
-  - Test eseguibili per verificare gli agenti di pentest AI rispetto al nuovo standard OWASP APTS: utile per valutare fornitori di pentest autonomo.
-- [Quattro-Labs/sqan](https://github.com/Quattro-Labs/sqan)
-  - Inventario crittografico post-quantum con output CBOM: base concreta per i requisiti crittografici di DORA e NIS2.
-- [lasso-security/wagyu](https://github.com/lasso-security/wagyu)
-  - Dal vendor Lasso Security, scanner per i server di autorizzazione WAG dei workload agentici, con laboratorio vulnerabile per esercitarsi.
+- [alpkeskin/mosint](https://github.com/alpkeskin/mosint)
+  - Il classico tool di email OSINT riscritto come grafo di evidenze con fonti citate ed esposizione a breach e infostealer, pensato anche per agenti AI.
+- [grisutheguru/nemesiis-iocs](https://github.com/grisutheguru/nemesiis-iocs)
+  - IOC pubblici consolidati e regole difensive per NemesIIS (CVE-2026-142748), con fonte per ogni indicatore: utile subito per hunting sui server IIS.
+- [ndom91/AgentPot](https://github.com/ndom91/AgentPot)
+  - Deception per l'era degli agenti: finti bot di supporto, API di modelli e server MCP che registrano chi li sonda.
 
 <a id="archive"></a>
 
@@ -70,6 +70,7 @@ Testo completo: [digests/2026/12/2026-12-15.md](digests/2026/12/2026-12-15.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-16 | [digests/2026/12/2026-12-16.md](digests/2026/12/2026-12-16.md) |
 | 2026-12-15 | [digests/2026/12/2026-12-15.md](digests/2026/12/2026-12-15.md) |
 | 2026-12-14 | [digests/2026/12/2026-12-14.md](digests/2026/12/2026-12-14.md) |
 | 2026-12-13 | [digests/2026/12/2026-12-13.md](digests/2026/12/2026-12-13.md) |
