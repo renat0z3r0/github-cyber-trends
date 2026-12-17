@@ -20,17 +20,17 @@ Sparse categories are kept visible and tagged *(few valid results today)*.
 
 Content license: [CC BY 4.0](LICENSE).
 
-## Latest digest (2026-12-16)
+## Latest digest (2026-12-17)
 
-Full text: [digests/2026/12/2026-12-16.md](digests/2026/12/2026-12-16.md)
+Full text: [digests/2026/12/2026-12-17.md](digests/2026/12/2026-12-17.md)
 
 ## Top picks today
-- [alpkeskin/mosint](https://github.com/alpkeskin/mosint)
-  - The classic email OSINT tool rebuilt as an evidence graph with cited sources and breach and infostealer exposure, built for AI agents too.
-- [grisutheguru/nemesiis-iocs](https://github.com/grisutheguru/nemesiis-iocs)
-  - Consolidated public IOCs and defensive rules for NemesIIS (CVE-2026-142748) with per-indicator sources, ready for hunting on IIS servers.
-- [ndom91/AgentPot](https://github.com/ndom91/AgentPot)
-  - Deception for the agent era: decoy support bots, model APIs and MCP servers that record whoever probes them.
+- [lucidbit/argus-scan](https://github.com/lucidbit/argus-scan)
+  - Detects AI-agent-driven attacks such as ARTEX offline in web access logs: a practical defensive tool for this week's emerging threat.
+- [fthomasella/gatenx](https://github.com/fthomasella/gatenx)
+  - A local zero-trust gateway that keeps untrusted input as data and blocks prompt injection and risky MCP calls before they reach coding agents.
+- [lennartschoch/tokensink](https://github.com/lennartschoch/tokensink)
+  - Deception aimed at offensive AI agents: realistic fake services that trap them and burn their tokens, slowing automated reconnaissance.
 
 ---
 
@@ -52,17 +52,17 @@ Le categorie con pochi risultati validi restano visibili e sono segnalate con *(
 
 Licenza dei contenuti: [CC BY 4.0](LICENSE).
 
-## Ultimo digest (2026-12-16)
+## Ultimo digest (2026-12-17)
 
-Testo completo: [digests/2026/12/2026-12-16.md](digests/2026/12/2026-12-16.md)
+Testo completo: [digests/2026/12/2026-12-17.md](digests/2026/12/2026-12-17.md)
 
 ## Più interessanti oggi
-- [alpkeskin/mosint](https://github.com/alpkeskin/mosint)
-  - Il classico tool di email OSINT riscritto come grafo di evidenze con fonti citate ed esposizione a breach e infostealer, pensato anche per agenti AI.
-- [grisutheguru/nemesiis-iocs](https://github.com/grisutheguru/nemesiis-iocs)
-  - IOC pubblici consolidati e regole difensive per NemesIIS (CVE-2026-142748), con fonte per ogni indicatore: utile subito per hunting sui server IIS.
-- [ndom91/AgentPot](https://github.com/ndom91/AgentPot)
-  - Deception per l'era degli agenti: finti bot di supporto, API di modelli e server MCP che registrano chi li sonda.
+- [lucidbit/argus-scan](https://github.com/lucidbit/argus-scan)
+  - Rileva offline negli access log gli attacchi condotti da agenti AI come ARTEX: uno strumento difensivo concreto per la minaccia emergente della settimana.
+- [fthomasella/gatenx](https://github.com/fthomasella/gatenx)
+  - Gateway zero-trust locale che tiene l'input non fidato come dato e blocca prompt injection e chiamate MCP rischiose prima che arrivino agli agenti di coding.
+- [lennartschoch/tokensink](https://github.com/lennartschoch/tokensink)
+  - Deception mirata agli agenti AI offensivi: finti servizi realistici che li intrappolano e ne bruciano i token, rallentando la ricognizione automatica.
 
 <a id="archive"></a>
 
@@ -70,6 +70,7 @@ Testo completo: [digests/2026/12/2026-12-16.md](digests/2026/12/2026-12-16.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-17 | [digests/2026/12/2026-12-17.md](digests/2026/12/2026-12-17.md) |
 | 2026-12-16 | [digests/2026/12/2026-12-16.md](digests/2026/12/2026-12-16.md) |
 | 2026-12-15 | [digests/2026/12/2026-12-15.md](digests/2026/12/2026-12-15.md) |
 | 2026-12-14 | [digests/2026/12/2026-12-14.md](digests/2026/12/2026-12-14.md) |
