@@ -8,17 +8,17 @@ layout: home
 
 A daily curated digest of new, actively maintained open-source cybersecurity repositories, across 15 categories.
 
-## Latest digest (2026-12-17)
+## Latest digest (2026-12-18)
 
-Full text: [digests/2026/12/2026-12-17.md](digests/2026/12/2026-12-17.md)
+Full text: [digests/2026/12/2026-12-18.md](digests/2026/12/2026-12-18.md)
 
 ## Top picks today
-- [lucidbit/argus-scan](https://github.com/lucidbit/argus-scan)
-  - Detects AI-agent-driven attacks such as ARTEX offline in web access logs: a practical defensive tool for this week's emerging threat.
-- [fthomasella/gatenx](https://github.com/fthomasella/gatenx)
-  - A local zero-trust gateway that keeps untrusted input as data and blocks prompt injection and risky MCP calls before they reach coding agents.
-- [lennartschoch/tokensink](https://github.com/lennartschoch/tokensink)
-  - Deception aimed at offensive AI agents: realistic fake services that trap them and burn their tokens, slowing automated reconnaissance.
+- [manifold-security/chicane](https://github.com/manifold-security/chicane)
+  - A high-speed Go active-defense edge proxy that diverts autonomous offensive AI agents into decoys before they hit real infrastructure.
+- [jannikloehr/grisma](https://github.com/jannikloehr/grisma)
+  - An open-source Go ISMS built around ISO 27001, BSI IT-Grundschutz and NIS2, giving European security teams a concrete self-hosted GRC option.
+- [borer-lol/borer](https://github.com/borer-lol/borer)
+  - A fast Rust-based binary analysis and reverse engineering workbench designed from the ground up for both human analysts and AI workflows.
 
 ---
 
@@ -26,17 +26,17 @@ Full text: [digests/2026/12/2026-12-17.md](digests/2026/12/2026-12-17.md)
 
 Digest quotidiano e curato di repository open source di cybersecurity, nuovi e attivamente mantenuti, in 15 categorie.
 
-## Ultimo digest (2026-12-17)
+## Ultimo digest (2026-12-18)
 
-Testo completo: [digests/2026/12/2026-12-17.md](digests/2026/12/2026-12-17.md)
+Testo completo: [digests/2026/12/2026-12-18.md](digests/2026/12/2026-12-18.md)
 
 ## Più interessanti oggi
-- [lucidbit/argus-scan](https://github.com/lucidbit/argus-scan)
-  - Rileva offline negli access log gli attacchi condotti da agenti AI come ARTEX: uno strumento difensivo concreto per la minaccia emergente della settimana.
-- [fthomasella/gatenx](https://github.com/fthomasella/gatenx)
-  - Gateway zero-trust locale che tiene l'input non fidato come dato e blocca prompt injection e chiamate MCP rischiose prima che arrivino agli agenti di coding.
-- [lennartschoch/tokensink](https://github.com/lennartschoch/tokensink)
-  - Deception mirata agli agenti AI offensivi: finti servizi realistici che li intrappolano e ne bruciano i token, rallentando la ricognizione automatica.
+- [manifold-security/chicane](https://github.com/manifold-security/chicane)
+  - Edge proxy active-defense in Go che devia gli agenti AI offensivi autonomi verso decoy prima che raggiungano l'infrastruttura reale.
+- [jannikloehr/grisma](https://github.com/jannikloehr/grisma)
+  - ISMS open-source in Go costruito attorno a ISO 27001, BSI IT-Grundschutz e NIS2, una base self-hosted concreta per team europei di GRC.
+- [borer-lol/borer](https://github.com/borer-lol/borer)
+  - Workbench di analisi binaria e reverse engineering in Rust veloce e pensato fin dall'inizio sia per analisti umani sia per workflow AI.
 
 <a id="archive"></a>
 
@@ -44,6 +44,7 @@ Testo completo: [digests/2026/12/2026-12-17.md](digests/2026/12/2026-12-17.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-18 | [digests/2026/12/2026-12-18.md](digests/2026/12/2026-12-18.md) |
 | 2026-12-17 | [digests/2026/12/2026-12-17.md](digests/2026/12/2026-12-17.md) |
 | 2026-12-16 | [digests/2026/12/2026-12-16.md](digests/2026/12/2026-12-16.md) |
 | 2026-12-15 | [digests/2026/12/2026-12-15.md](digests/2026/12/2026-12-15.md) |
