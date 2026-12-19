@@ -8,17 +8,17 @@ layout: home
 
 A daily curated digest of new, actively maintained open-source cybersecurity repositories, across 15 categories.
 
-## Latest digest (2026-12-18)
+## Latest digest (2026-12-19)
 
-Full text: [digests/2026/12/2026-12-18.md](digests/2026/12/2026-12-18.md)
+Full text: [digests/2026/12/2026-12-19.md](digests/2026/12/2026-12-19.md)
 
 ## Top picks today
-- [manifold-security/chicane](https://github.com/manifold-security/chicane)
-  - A high-speed Go active-defense edge proxy that diverts autonomous offensive AI agents into decoys before they hit real infrastructure.
-- [jannikloehr/grisma](https://github.com/jannikloehr/grisma)
-  - An open-source Go ISMS built around ISO 27001, BSI IT-Grundschutz and NIS2, giving European security teams a concrete self-hosted GRC option.
-- [borer-lol/borer](https://github.com/borer-lol/borer)
-  - A fast Rust-based binary analysis and reverse engineering workbench designed from the ground up for both human analysts and AI workflows.
+- [zuhairhalawa/idorbite](https://github.com/zuhairhalawa/idorbite)
+  - A static scanner that flags sibling-handler authorization gaps (IDOR and BOLA), targeting a high-impact bug class that traditional SAST tools routinely miss.
+- [alokemajumder/Wazuh-MCP-Server](https://github.com/alokemajumder/Wazuh-MCP-Server)
+  - An MCP server exposing 56 Wazuh SIEM tools for alert triage, threat hunting, vulnerability tracking and compliance inside modern agentic SOC workflows.
+- [BakeLens/crust](https://github.com/BakeLens/crust)
+  - Open-source runtime security infrastructure for AI agents that intercepts and blocks dangerous tool calls before they execute.
 
 ---
 
@@ -26,17 +26,17 @@ Full text: [digests/2026/12/2026-12-18.md](digests/2026/12/2026-12-18.md)
 
 Digest quotidiano e curato di repository open source di cybersecurity, nuovi e attivamente mantenuti, in 15 categorie.
 
-## Ultimo digest (2026-12-18)
+## Ultimo digest (2026-12-19)
 
-Testo completo: [digests/2026/12/2026-12-18.md](digests/2026/12/2026-12-18.md)
+Testo completo: [digests/2026/12/2026-12-19.md](digests/2026/12/2026-12-19.md)
 
 ## Più interessanti oggi
-- [manifold-security/chicane](https://github.com/manifold-security/chicane)
-  - Edge proxy active-defense in Go che devia gli agenti AI offensivi autonomi verso decoy prima che raggiungano l'infrastruttura reale.
-- [jannikloehr/grisma](https://github.com/jannikloehr/grisma)
-  - ISMS open-source in Go costruito attorno a ISO 27001, BSI IT-Grundschutz e NIS2, una base self-hosted concreta per team europei di GRC.
-- [borer-lol/borer](https://github.com/borer-lol/borer)
-  - Workbench di analisi binaria e reverse engineering in Rust veloce e pensato fin dall'inizio sia per analisti umani sia per workflow AI.
+- [zuhairhalawa/idorbite](https://github.com/zuhairhalawa/idorbite)
+  - Scanner statico che rileva lacune di autorizzazione tra handler paralleli (IDOR / BOLA), una classe di bug critica spesso invisibile ai SAST tradizionali.
+- [alokemajumder/Wazuh-MCP-Server](https://github.com/alokemajumder/Wazuh-MCP-Server)
+  - Server MCP per Wazuh SIEM con 56 tool dedicati a triage degli alert, threat hunting, vulnerabilità e compliance nei workflow SOC agentici.
+- [BakeLens/crust](https://github.com/BakeLens/crust)
+  - Infrastruttura open-source di sicurezza runtime per agenti AI che intercetta e blocca comportamenti o chiamate pericolose prima dell'esecuzione.
 
 <a id="archive"></a>
 
@@ -44,6 +44,7 @@ Testo completo: [digests/2026/12/2026-12-18.md](digests/2026/12/2026-12-18.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-19 | [digests/2026/12/2026-12-19.md](digests/2026/12/2026-12-19.md) |
 | 2026-12-18 | [digests/2026/12/2026-12-18.md](digests/2026/12/2026-12-18.md) |
 | 2026-12-17 | [digests/2026/12/2026-12-17.md](digests/2026/12/2026-12-17.md) |
 | 2026-12-16 | [digests/2026/12/2026-12-16.md](digests/2026/12/2026-12-16.md) |
