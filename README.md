@@ -20,17 +20,17 @@ Sparse categories are kept visible and tagged *(few valid results today)*.
 
 Content license: [CC BY 4.0](LICENSE).
 
-## Latest digest (2026-12-19)
+## Latest digest (2026-12-20)
 
-Full text: [digests/2026/12/2026-12-19.md](digests/2026/12/2026-12-19.md)
+Full text: [digests/2026/12/2026-12-20.md](digests/2026/12/2026-12-20.md)
 
 ## Top picks today
-- [zuhairhalawa/idorbite](https://github.com/zuhairhalawa/idorbite)
-  - A static scanner that flags sibling-handler authorization gaps (IDOR and BOLA), targeting a high-impact bug class that traditional SAST tools routinely miss.
-- [alokemajumder/Wazuh-MCP-Server](https://github.com/alokemajumder/Wazuh-MCP-Server)
-  - An MCP server exposing 56 Wazuh SIEM tools for alert triage, threat hunting, vulnerability tracking and compliance inside modern agentic SOC workflows.
-- [BakeLens/crust](https://github.com/BakeLens/crust)
-  - Open-source runtime security infrastructure for AI agents that intercepts and blocks dangerous tool calls before they execute.
+- [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
+  - An offline, deterministic pytest plugin that audits what AI agents actually did from recorded traces without relying on LLM judges.
+- [varpulis/varpulis](https://github.com/varpulis/varpulis)
+  - A Rust streaming detection engine that runs stateful cross-host correlation rules directly on forwarded event streams outside the SIEM.
+- [C0oki3s/veilgate](https://github.com/C0oki3s/veilgate)
+  - A Go asymmetric deception proxy that identifies suspected adversarial AI agents and diverts them into consistent, isolated decoy environments.
 
 ---
 
@@ -52,17 +52,17 @@ Le categorie con pochi risultati validi restano visibili e sono segnalate con *(
 
 Licenza dei contenuti: [CC BY 4.0](LICENSE).
 
-## Ultimo digest (2026-12-19)
+## Ultimo digest (2026-12-20)
 
-Testo completo: [digests/2026/12/2026-12-19.md](digests/2026/12/2026-12-19.md)
+Testo completo: [digests/2026/12/2026-12-20.md](digests/2026/12/2026-12-20.md)
 
 ## Più interessanti oggi
-- [zuhairhalawa/idorbite](https://github.com/zuhairhalawa/idorbite)
-  - Scanner statico che rileva lacune di autorizzazione tra handler paralleli (IDOR / BOLA), una classe di bug critica spesso invisibile ai SAST tradizionali.
-- [alokemajumder/Wazuh-MCP-Server](https://github.com/alokemajumder/Wazuh-MCP-Server)
-  - Server MCP per Wazuh SIEM con 56 tool dedicati a triage degli alert, threat hunting, vulnerabilità e compliance nei workflow SOC agentici.
-- [BakeLens/crust](https://github.com/BakeLens/crust)
-  - Infrastruttura open-source di sicurezza runtime per agenti AI che intercetta e blocca comportamenti o chiamate pericolose prima dell'esecuzione.
+- [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
+  - Plugin pytest offline e deterministico che verifica dai trace registrati cosa hanno realmente fatto gli agenti AI, senza chiamate LLM.
+- [varpulis/varpulis](https://github.com/varpulis/varpulis)
+  - Motore di detection streaming in Rust per regole di correlazione stateful multi-host direttamente sullo stream di eventi fuori dal SIEM.
+- [C0oki3s/veilgate](https://github.com/C0oki3s/veilgate)
+  - Proxy di deception asimmetrica in Go che intercetta sospetti agenti AI malevoli e li devia in ambienti esca coerenti e isolati.
 
 <a id="archive"></a>
 
@@ -70,6 +70,7 @@ Testo completo: [digests/2026/12/2026-12-19.md](digests/2026/12/2026-12-19.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-20 | [digests/2026/12/2026-12-20.md](digests/2026/12/2026-12-20.md) |
 | 2026-12-19 | [digests/2026/12/2026-12-19.md](digests/2026/12/2026-12-19.md) |
 | 2026-12-18 | [digests/2026/12/2026-12-18.md](digests/2026/12/2026-12-18.md) |
 | 2026-12-17 | [digests/2026/12/2026-12-17.md](digests/2026/12/2026-12-17.md) |
