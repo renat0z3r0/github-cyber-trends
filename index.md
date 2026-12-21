@@ -8,17 +8,17 @@ layout: home
 
 A daily curated digest of new, actively maintained open-source cybersecurity repositories, across 15 categories.
 
-## Latest digest (2026-12-20)
+## Latest digest (2026-12-21)
 
-Full text: [digests/2026/12/2026-12-20.md](digests/2026/12/2026-12-20.md)
+Full text: [digests/2026/12/2026-12-21.md](digests/2026/12/2026-12-21.md)
 
 ## Top picks today
-- [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
-  - An offline, deterministic pytest plugin that audits what AI agents actually did from recorded traces without relying on LLM judges.
-- [varpulis/varpulis](https://github.com/varpulis/varpulis)
-  - A Rust streaming detection engine that runs stateful cross-host correlation rules directly on forwarded event streams outside the SIEM.
-- [C0oki3s/veilgate](https://github.com/C0oki3s/veilgate)
-  - A Go asymmetric deception proxy that identifies suspected adversarial AI agents and diverts them into consistent, isolated decoy environments.
+- [WebDecoy/FCaptcha](https://github.com/WebDecoy/FCaptcha)
+  - A self-hosted invisible CAPTCHA built to detect AI agents driving real browsers while meeting GDPR, WCAG 2.2 AA, and EAA requirements.
+- [Altumptic/Terrako](https://github.com/Altumptic/Terrako)
+  - An offline Rust reverse engineering engine for PE, ELF, and Mach-O binaries across x86, x64, and AArch64 with control-flow graphs and pseudocode.
+- [0xsp-SRD/aether](https://github.com/0xsp-SRD/aether)
+  - A Zig-based Windows live memory-forensics and threat hunting engine that scans active process memory for malicious artifacts.
 
 ---
 
@@ -26,17 +26,17 @@ Full text: [digests/2026/12/2026-12-20.md](digests/2026/12/2026-12-20.md)
 
 Digest quotidiano e curato di repository open source di cybersecurity, nuovi e attivamente mantenuti, in 15 categorie.
 
-## Ultimo digest (2026-12-20)
+## Ultimo digest (2026-12-21)
 
-Testo completo: [digests/2026/12/2026-12-20.md](digests/2026/12/2026-12-20.md)
+Testo completo: [digests/2026/12/2026-12-21.md](digests/2026/12/2026-12-21.md)
 
 ## Più interessanti oggi
-- [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
-  - Plugin pytest offline e deterministico che verifica dai trace registrati cosa hanno realmente fatto gli agenti AI, senza chiamate LLM.
-- [varpulis/varpulis](https://github.com/varpulis/varpulis)
-  - Motore di detection streaming in Rust per regole di correlazione stateful multi-host direttamente sullo stream di eventi fuori dal SIEM.
-- [C0oki3s/veilgate](https://github.com/C0oki3s/veilgate)
-  - Proxy di deception asimmetrica in Go che intercetta sospetti agenti AI malevoli e li devia in ambienti esca coerenti e isolati.
+- [WebDecoy/FCaptcha](https://github.com/WebDecoy/FCaptcha)
+  - CAPTCHA invisibile self-hosted che rileva agenti AI alla guida di browser reali, progettato per GDPR, WCAG 2.2 AA ed EAA.
+- [Altumptic/Terrako](https://github.com/Altumptic/Terrako)
+  - Motore di reverse engineering open-source in Rust completamente offline per PE, ELF e Mach-O (x86/x64/AArch64) con grafi e pseudocodice.
+- [0xsp-SRD/aether](https://github.com/0xsp-SRD/aether)
+  - Motore di memory forensics e threat hunting live su Windows scritto in Zig per individuare artefatti malevoli nei processi attivi.
 
 <a id="archive"></a>
 
@@ -44,6 +44,7 @@ Testo completo: [digests/2026/12/2026-12-20.md](digests/2026/12/2026-12-20.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-21 | [digests/2026/12/2026-12-21.md](digests/2026/12/2026-12-21.md) |
 | 2026-12-20 | [digests/2026/12/2026-12-20.md](digests/2026/12/2026-12-20.md) |
 | 2026-12-19 | [digests/2026/12/2026-12-19.md](digests/2026/12/2026-12-19.md) |
 | 2026-12-18 | [digests/2026/12/2026-12-18.md](digests/2026/12/2026-12-18.md) |
