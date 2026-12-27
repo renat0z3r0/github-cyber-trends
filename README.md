@@ -20,17 +20,17 @@ Sparse categories are kept visible and tagged *(few valid results today)*.
 
 Content license: [CC BY 4.0](LICENSE).
 
-## Latest digest (2026-12-23)
+## Latest digest (2026-12-27)
 
-Full text: [digests/2026/12/2026-12-23.md](digests/2026/12/2026-12-23.md)
+Full text: [digests/2026/12/2026-12-27.md](digests/2026/12/2026-12-27.md)
 
 ## Top picks today
-- [DataDog/kangal](https://github.com/DataDog/kangal)
-  - Datadog's modular Go macOS forensics collector for incident response triage.
-- [berabuddies/Semia](https://github.com/berabuddies/Semia)
-  - Security audit tool for AI agent skills that reveals what a skill actually does before it runs on your machine.
-- [canardu1/atlas-ice](https://github.com/canardu1/atlas-ice)
-  - Bot traps for Ubuntu and Plesk servers: SSH tarpit, LLM-driven fake shell and CrowdSec bans.
+- [kontext-security/kontext](https://github.com/kontext-security/kontext)
+  - Runtime security for AI agents with permission mapping and enforcement, addressing the growing risk of agents with access to enterprise systems.
+- [vzdr/cantic-maze](https://github.com/vzdr/cantic-maze)
+  - Web deception that leads attackers into a made-up company instead of blocking them, collecting telemetry without tipping them off.
+- [EynaExp/reva](https://github.com/EynaExp/reva)
+  - Self-hosted reverse engineering workbench with an AI analyst and per-file sandbox, useful for triaging suspicious binaries without cloud services.
 
 ---
 
@@ -52,17 +52,17 @@ Le categorie con pochi risultati validi restano visibili e sono segnalate con *(
 
 Licenza dei contenuti: [CC BY 4.0](LICENSE).
 
-## Ultimo digest (2026-12-23)
+## Ultimo digest (2026-12-27)
 
-Testo completo: [digests/2026/12/2026-12-23.md](digests/2026/12/2026-12-23.md)
+Testo completo: [digests/2026/12/2026-12-27.md](digests/2026/12/2026-12-27.md)
 
 ## Più interessanti oggi
-- [DataDog/kangal](https://github.com/DataDog/kangal)
-  - Collector forense modulare per macOS rilasciato da Datadog: colma un vuoto reale nel triage IR su Mac aziendali.
-- [berabuddies/Semia](https://github.com/berabuddies/Semia)
-  - Audit di sicurezza delle skill per agenti AI prima dell'installazione: risponde direttamente al rischio supply-chain degli agenti.
-- [canardu1/atlas-ice](https://github.com/canardu1/atlas-ice)
-  - Trappole per bot con tarpit SSH, shell finta guidata da LLM e ban CrowdSec: deception pratica e pronta per server esposti.
+- [kontext-security/kontext](https://github.com/kontext-security/kontext)
+  - Sicurezza runtime per agenti AI con inventario dei permessi ed enforcement: risponde al rischio crescente degli agenti con accesso a sistemi aziendali.
+- [vzdr/cantic-maze](https://github.com/vzdr/cantic-maze)
+  - Deception applicata al web: invece di bloccare l'attaccante lo porta in un'azienda fittizia, raccogliendo telemetria senza allertarlo.
+- [EynaExp/reva](https://github.com/EynaExp/reva)
+  - Workbench di reverse engineering self-hosted con analista AI e sandbox per file: utile per triage di binari sospetti senza servizi cloud.
 
 <a id="archive"></a>
 
@@ -70,6 +70,7 @@ Testo completo: [digests/2026/12/2026-12-23.md](digests/2026/12/2026-12-23.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-27 | [digests/2026/12/2026-12-27.md](digests/2026/12/2026-12-27.md) |
 | 2026-12-23 | [digests/2026/12/2026-12-23.md](digests/2026/12/2026-12-23.md) |
 | 2026-12-21 | [digests/2026/12/2026-12-21.md](digests/2026/12/2026-12-21.md) |
 | 2026-12-20 | [digests/2026/12/2026-12-20.md](digests/2026/12/2026-12-20.md) |
