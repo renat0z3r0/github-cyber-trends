@@ -8,17 +8,17 @@ layout: home
 
 A daily curated digest of new, actively maintained open-source cybersecurity repositories, across 15 categories.
 
-## Latest digest (2026-12-27)
+## Latest digest (2026-12-28)
 
-Full text: [digests/2026/12/2026-12-27.md](digests/2026/12/2026-12-27.md)
+Full text: [digests/2026/12/2026-12-28.md](digests/2026/12/2026-12-28.md)
 
 ## Top picks today
-- [kontext-security/kontext](https://github.com/kontext-security/kontext)
-  - Runtime security for AI agents with permission mapping and enforcement, addressing the growing risk of agents with access to enterprise systems.
-- [vzdr/cantic-maze](https://github.com/vzdr/cantic-maze)
-  - Web deception that leads attackers into a made-up company instead of blocking them, collecting telemetry without tipping them off.
-- [EynaExp/reva](https://github.com/EynaExp/reva)
-  - Self-hosted reverse engineering workbench with an AI analyst and per-file sandbox, useful for triaging suspicious binaries without cloud services.
+- [trailofbits/CoBRA](https://github.com/trailofbits/CoBRA)
+  - Trail of Bits' MBA simplifier tackles one of the hardest obfuscation layers in protected software and malware reversing.
+- [Escape-Technologies/clewless](https://github.com/Escape-Technologies/clewless)
+  - Deception aimed at offensive AI agents: a reverse proxy that sends them chasing a fake version of the app.
+- [devzeroo/PacketTriage](https://github.com/devzeroo/PacketTriage)
+  - Instant PCAP triage with 300+ signatures, handy for DFIR and network troubleshooting without a full stack.
 
 ---
 
@@ -26,17 +26,17 @@ Full text: [digests/2026/12/2026-12-27.md](digests/2026/12/2026-12-27.md)
 
 Digest quotidiano e curato di repository open source di cybersecurity, nuovi e attivamente mantenuti, in 15 categorie.
 
-## Ultimo digest (2026-12-27)
+## Ultimo digest (2026-12-28)
 
-Testo completo: [digests/2026/12/2026-12-27.md](digests/2026/12/2026-12-27.md)
+Testo completo: [digests/2026/12/2026-12-28.md](digests/2026/12/2026-12-28.md)
 
 ## Più interessanti oggi
-- [kontext-security/kontext](https://github.com/kontext-security/kontext)
-  - Sicurezza runtime per agenti AI con inventario dei permessi ed enforcement: risponde al rischio crescente degli agenti con accesso a sistemi aziendali.
-- [vzdr/cantic-maze](https://github.com/vzdr/cantic-maze)
-  - Deception applicata al web: invece di bloccare l'attaccante lo porta in un'azienda fittizia, raccogliendo telemetria senza allertarlo.
-- [EynaExp/reva](https://github.com/EynaExp/reva)
-  - Workbench di reverse engineering self-hosted con analista AI e sandbox per file: utile per triage di binari sospetti senza servizi cloud.
+- [trailofbits/CoBRA](https://github.com/trailofbits/CoBRA)
+  - Deoffuscatore MBA di Trail of Bits: affronta una delle protezioni più dure nel reverse di malware e software protetto.
+- [Escape-Technologies/clewless](https://github.com/Escape-Technologies/clewless)
+  - Deception contro gli agenti AI offensivi: un reverse proxy che li manda a inseguire una versione finta dell'app, coerente con le tecnologie di inganno.
+- [devzeroo/PacketTriage](https://github.com/devzeroo/PacketTriage)
+  - Triage di PCAP immediato con oltre 300 firme: utile in DFIR e troubleshooting di rete senza montare uno stack completo.
 
 <a id="archive"></a>
 
@@ -44,6 +44,7 @@ Testo completo: [digests/2026/12/2026-12-27.md](digests/2026/12/2026-12-27.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-28 | [digests/2026/12/2026-12-28.md](digests/2026/12/2026-12-28.md) |
 | 2026-12-27 | [digests/2026/12/2026-12-27.md](digests/2026/12/2026-12-27.md) |
 | 2026-12-23 | [digests/2026/12/2026-12-23.md](digests/2026/12/2026-12-23.md) |
 | 2026-12-21 | [digests/2026/12/2026-12-21.md](digests/2026/12/2026-12-21.md) |
