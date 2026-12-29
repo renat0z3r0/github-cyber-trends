@@ -20,17 +20,17 @@ Sparse categories are kept visible and tagged *(few valid results today)*.
 
 Content license: [CC BY 4.0](LICENSE).
 
-## Latest digest (2026-12-28)
+## Latest digest (2026-12-29)
 
-Full text: [digests/2026/12/2026-12-28.md](digests/2026/12/2026-12-28.md)
+Full text: [digests/2026/12/2026-12-29.md](digests/2026/12/2026-12-29.md)
 
 ## Top picks today
-- [trailofbits/CoBRA](https://github.com/trailofbits/CoBRA)
-  - Trail of Bits' MBA simplifier tackles one of the hardest obfuscation layers in protected software and malware reversing.
-- [Escape-Technologies/clewless](https://github.com/Escape-Technologies/clewless)
-  - Deception aimed at offensive AI agents: a reverse proxy that sends them chasing a fake version of the app.
-- [devzeroo/PacketTriage](https://github.com/devzeroo/PacketTriage)
-  - Instant PCAP triage with 300+ signatures, handy for DFIR and network troubleshooting without a full stack.
+- [msuiche/dumpit-gpu](https://github.com/msuiche/dumpit-gpu)
+  - Physical NVIDIA VRAM acquisition from Matt Suiche brings memory forensics to the GPU, a largely uncovered area in DFIR.
+- [w1lliam1338/devmp](https://github.com/w1lliam1338/devmp)
+  - Open-source VMProtect devirtualizer that turns one of the protections most used by malware and commercial software back into native code.
+- [kkmookhey/outpace](https://github.com/kkmookhey/outpace)
+  - Indicators, a log scanner and a field guide for investigating machine-speed, AI-orchestrated intrusions: incident response built for the new threat model.
 
 ---
 
@@ -52,17 +52,17 @@ Le categorie con pochi risultati validi restano visibili e sono segnalate con *(
 
 Licenza dei contenuti: [CC BY 4.0](LICENSE).
 
-## Ultimo digest (2026-12-28)
+## Ultimo digest (2026-12-29)
 
-Testo completo: [digests/2026/12/2026-12-28.md](digests/2026/12/2026-12-28.md)
+Testo completo: [digests/2026/12/2026-12-29.md](digests/2026/12/2026-12-29.md)
 
 ## Più interessanti oggi
-- [trailofbits/CoBRA](https://github.com/trailofbits/CoBRA)
-  - Deoffuscatore MBA di Trail of Bits: affronta una delle protezioni più dure nel reverse di malware e software protetto.
-- [Escape-Technologies/clewless](https://github.com/Escape-Technologies/clewless)
-  - Deception contro gli agenti AI offensivi: un reverse proxy che li manda a inseguire una versione finta dell'app, coerente con le tecnologie di inganno.
-- [devzeroo/PacketTriage](https://github.com/devzeroo/PacketTriage)
-  - Triage di PCAP immediato con oltre 300 firme: utile in DFIR e troubleshooting di rete senza montare uno stack completo.
+- [msuiche/dumpit-gpu](https://github.com/msuiche/dumpit-gpu)
+  - Acquisizione fisica della VRAM NVIDIA firmata Matt Suiche: apre la memory forensics alla GPU, un'area quasi scoperta in DFIR.
+- [w1lliam1338/devmp](https://github.com/w1lliam1338/devmp)
+  - Devirtualizzatore VMProtect open source: riporta a codice nativo una delle protezioni più usate da malware e software commerciale.
+- [kkmookhey/outpace](https://github.com/kkmookhey/outpace)
+  - Indicatori, log scanner e guida operativa per indagare intrusioni orchestrate da AI a velocità macchina: IR pensato per il nuovo scenario.
 
 <a id="archive"></a>
 
@@ -70,6 +70,7 @@ Testo completo: [digests/2026/12/2026-12-28.md](digests/2026/12/2026-12-28.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-29 | [digests/2026/12/2026-12-29.md](digests/2026/12/2026-12-29.md) |
 | 2026-12-28 | [digests/2026/12/2026-12-28.md](digests/2026/12/2026-12-28.md) |
 | 2026-12-27 | [digests/2026/12/2026-12-27.md](digests/2026/12/2026-12-27.md) |
 | 2026-12-23 | [digests/2026/12/2026-12-23.md](digests/2026/12/2026-12-23.md) |
