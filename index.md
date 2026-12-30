@@ -8,17 +8,17 @@ layout: home
 
 A daily curated digest of new, actively maintained open-source cybersecurity repositories, across 15 categories.
 
-## Latest digest (2026-12-29)
+## Latest digest (2026-12-30)
 
-Full text: [digests/2026/12/2026-12-29.md](digests/2026/12/2026-12-29.md)
+Full text: [digests/2026/12/2026-12-30.md](digests/2026/12/2026-12-30.md)
 
 ## Top picks today
-- [msuiche/dumpit-gpu](https://github.com/msuiche/dumpit-gpu)
-  - Physical NVIDIA VRAM acquisition from Matt Suiche brings memory forensics to the GPU, a largely uncovered area in DFIR.
-- [w1lliam1338/devmp](https://github.com/w1lliam1338/devmp)
-  - Open-source VMProtect devirtualizer that turns one of the protections most used by malware and commercial software back into native code.
-- [kkmookhey/outpace](https://github.com/kkmookhey/outpace)
-  - Indicators, a log scanner and a field guide for investigating machine-speed, AI-orchestrated intrusions: incident response built for the new threat model.
+- [colombo-77/Trapman](https://github.com/colombo-77/Trapman)
+  - An endless honeypot maze for AI attack agents, where every clue opens another fake service: deception built for the new threat (470 stars in two days).
+- [magrathean-uk/auditex](https://github.com/magrathean-uk/auditex)
+  - Collects read-only audit evidence from Microsoft 365 and other platforms through a CLI or MCP, useful for NIS2, DORA and ISO 27001 without touching production.
+- [S3096/tricut](https://github.com/S3096/tricut)
+  - A security auditor and runtime firewall for AI coding agents and MCP servers in a single Go binary: practical control over a fast-growing attack surface.
 
 ---
 
@@ -26,17 +26,17 @@ Full text: [digests/2026/12/2026-12-29.md](digests/2026/12/2026-12-29.md)
 
 Digest quotidiano e curato di repository open source di cybersecurity, nuovi e attivamente mantenuti, in 15 categorie.
 
-## Ultimo digest (2026-12-29)
+## Ultimo digest (2026-12-30)
 
-Testo completo: [digests/2026/12/2026-12-29.md](digests/2026/12/2026-12-29.md)
+Testo completo: [digests/2026/12/2026-12-30.md](digests/2026/12/2026-12-30.md)
 
 ## Più interessanti oggi
-- [msuiche/dumpit-gpu](https://github.com/msuiche/dumpit-gpu)
-  - Acquisizione fisica della VRAM NVIDIA firmata Matt Suiche: apre la memory forensics alla GPU, un'area quasi scoperta in DFIR.
-- [w1lliam1338/devmp](https://github.com/w1lliam1338/devmp)
-  - Devirtualizzatore VMProtect open source: riporta a codice nativo una delle protezioni più usate da malware e software commerciale.
-- [kkmookhey/outpace](https://github.com/kkmookhey/outpace)
-  - Indicatori, log scanner e guida operativa per indagare intrusioni orchestrate da AI a velocità macchina: IR pensato per il nuovo scenario.
+- [colombo-77/Trapman](https://github.com/colombo-77/Trapman)
+  - Labirinto honeypot senza fine contro gli agenti di attacco AI: ogni indizio apre un nuovo servizio finto, deception pensata per la nuova minaccia (470 stelle in due giorni).
+- [magrathean-uk/auditex](https://github.com/magrathean-uk/auditex)
+  - Raccoglie in sola lettura le evidenze di audit da Microsoft 365 e altre piattaforme, via CLI o MCP: utile per NIS2, DORA e ISO 27001 senza toccare la produzione.
+- [S3096/tricut](https://github.com/S3096/tricut)
+  - Auditor e firewall a runtime per agenti di coding AI e server MCP in un solo binario Go: controllo concreto su una superficie d'attacco in piena crescita.
 
 <a id="archive"></a>
 
@@ -44,6 +44,7 @@ Testo completo: [digests/2026/12/2026-12-29.md](digests/2026/12/2026-12-29.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-30 | [digests/2026/12/2026-12-30.md](digests/2026/12/2026-12-30.md) |
 | 2026-12-29 | [digests/2026/12/2026-12-29.md](digests/2026/12/2026-12-29.md) |
 | 2026-12-28 | [digests/2026/12/2026-12-28.md](digests/2026/12/2026-12-28.md) |
 | 2026-12-27 | [digests/2026/12/2026-12-27.md](digests/2026/12/2026-12-27.md) |
