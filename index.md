@@ -8,17 +8,17 @@ layout: home
 
 A daily curated digest of new, actively maintained open-source cybersecurity repositories, across 15 categories.
 
-## Latest digest (2026-12-30)
+## Latest digest (2026-12-31)
 
-Full text: [digests/2026/12/2026-12-30.md](digests/2026/12/2026-12-30.md)
+Full text: [digests/2026/12/2026-12-31.md](digests/2026/12/2026-12-31.md)
 
 ## Top picks today
-- [colombo-77/Trapman](https://github.com/colombo-77/Trapman)
-  - An endless honeypot maze for AI attack agents, where every clue opens another fake service: deception built for the new threat (470 stars in two days).
-- [magrathean-uk/auditex](https://github.com/magrathean-uk/auditex)
-  - Collects read-only audit evidence from Microsoft 365 and other platforms through a CLI or MCP, useful for NIS2, DORA and ISO 27001 without touching production.
-- [S3096/tricut](https://github.com/S3096/tricut)
-  - A security auditor and runtime firewall for AI coding agents and MCP servers in a single Go binary: practical control over a fast-growing attack surface.
+- [rahuljoshua77/tameng](https://github.com/rahuljoshua77/tameng)
+  - SIEM, host agent and response console in a single self-hosted Go binary: lightweight detection and response for teams without a commercial XDR budget.
+- [afernandesvigo/draugrtector](https://github.com/afernandesvigo/draugrtector)
+  - A honeypot that identifies the ARTEX agentic attack framework from your own server, backed by a paper: deception aimed squarely at offensive AI agents.
+- [RedTeamRaccoon/ai-pentest-framework-indicators](https://github.com/RedTeamRaccoon/ai-pentest-framework-indicators)
+  - Ready-to-use indicators plus Sigma and YARA rules for 22 open-source AI pentest frameworks: practical coverage for a SOC that wants to see them coming.
 
 ---
 
@@ -26,17 +26,17 @@ Full text: [digests/2026/12/2026-12-30.md](digests/2026/12/2026-12-30.md)
 
 Digest quotidiano e curato di repository open source di cybersecurity, nuovi e attivamente mantenuti, in 15 categorie.
 
-## Ultimo digest (2026-12-30)
+## Ultimo digest (2026-12-31)
 
-Testo completo: [digests/2026/12/2026-12-30.md](digests/2026/12/2026-12-30.md)
+Testo completo: [digests/2026/12/2026-12-31.md](digests/2026/12/2026-12-31.md)
 
 ## Più interessanti oggi
-- [colombo-77/Trapman](https://github.com/colombo-77/Trapman)
-  - Labirinto honeypot senza fine contro gli agenti di attacco AI: ogni indizio apre un nuovo servizio finto, deception pensata per la nuova minaccia (470 stelle in due giorni).
-- [magrathean-uk/auditex](https://github.com/magrathean-uk/auditex)
-  - Raccoglie in sola lettura le evidenze di audit da Microsoft 365 e altre piattaforme, via CLI o MCP: utile per NIS2, DORA e ISO 27001 senza toccare la produzione.
-- [S3096/tricut](https://github.com/S3096/tricut)
-  - Auditor e firewall a runtime per agenti di coding AI e server MCP in un solo binario Go: controllo concreto su una superficie d'attacco in piena crescita.
+- [rahuljoshua77/tameng](https://github.com/rahuljoshua77/tameng)
+  - SIEM, agente host e console di risposta in un solo binario Go self-hosted: una detection & response leggera per chi non ha budget da XDR commerciale.
+- [afernandesvigo/draugrtector](https://github.com/afernandesvigo/draugrtector)
+  - Honeypot che riconosce dal proprio server il framework di attacco agentico ARTEX, con codice a supporto di un paper: deception mirata alla nuova minaccia degli agenti AI offensivi.
+- [RedTeamRaccoon/ai-pentest-framework-indicators](https://github.com/RedTeamRaccoon/ai-pentest-framework-indicators)
+  - Indicatori, regole Sigma e YARA pronti all'uso per 22 framework open-source di pentest AI: copertura concreta per un SOC che vuole vederli arrivare.
 
 <a id="archive"></a>
 
@@ -44,6 +44,7 @@ Testo completo: [digests/2026/12/2026-12-30.md](digests/2026/12/2026-12-30.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2026-12-31 | [digests/2026/12/2026-12-31.md](digests/2026/12/2026-12-31.md) |
 | 2026-12-30 | [digests/2026/12/2026-12-30.md](digests/2026/12/2026-12-30.md) |
 | 2026-12-29 | [digests/2026/12/2026-12-29.md](digests/2026/12/2026-12-29.md) |
 | 2026-12-28 | [digests/2026/12/2026-12-28.md](digests/2026/12/2026-12-28.md) |
