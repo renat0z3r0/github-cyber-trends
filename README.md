@@ -20,17 +20,17 @@ Sparse categories are kept visible and tagged *(few valid results today)*.
 
 Content license: [CC BY 4.0](LICENSE).
 
-## Latest digest (2026-12-31)
+## Latest digest (2027-01-01)
 
-Full text: [digests/2026/12/2026-12-31.md](digests/2026/12/2026-12-31.md)
+Full text: [digests/2027/01/2027-01-01.md](digests/2027/01/2027-01-01.md)
 
 ## Top picks today
-- [rahuljoshua77/tameng](https://github.com/rahuljoshua77/tameng)
-  - SIEM, host agent and response console in a single self-hosted Go binary: lightweight detection and response for teams without a commercial XDR budget.
-- [afernandesvigo/draugrtector](https://github.com/afernandesvigo/draugrtector)
-  - A honeypot that identifies the ARTEX agentic attack framework from your own server, backed by a paper: deception aimed squarely at offensive AI agents.
-- [RedTeamRaccoon/ai-pentest-framework-indicators](https://github.com/RedTeamRaccoon/ai-pentest-framework-indicators)
-  - Ready-to-use indicators plus Sigma and YARA rules for 22 open-source AI pentest frameworks: practical coverage for a SOC that wants to see them coming.
+- [osert-org/osert-suite](https://github.com/osert-org/osert-suite)
+  - Free, open-source web security testing suite with proxy, Repeater and Intruder: a libre Burp alternative that passed 3,000 stars in a few months.
+- [eunomia-bpf/ActPlane](https://github.com/eunomia-bpf/ActPlane)
+  - Enforces information-flow policies on AI agents with eBPF: kernel-level control over what an agent can read and where it can send it.
+- [saenel/ArtexFight](https://github.com/saenel/ArtexFight)
+  - Defensive reverse proxy that spots automated probes and diverts suspicious sessions into synthetic decoys: deception built for AI-agent-driven attacks.
 
 ---
 
@@ -52,17 +52,17 @@ Le categorie con pochi risultati validi restano visibili e sono segnalate con *(
 
 Licenza dei contenuti: [CC BY 4.0](LICENSE).
 
-## Ultimo digest (2026-12-31)
+## Ultimo digest (2027-01-01)
 
-Testo completo: [digests/2026/12/2026-12-31.md](digests/2026/12/2026-12-31.md)
+Testo completo: [digests/2027/01/2027-01-01.md](digests/2027/01/2027-01-01.md)
 
 ## Più interessanti oggi
-- [rahuljoshua77/tameng](https://github.com/rahuljoshua77/tameng)
-  - SIEM, agente host e console di risposta in un solo binario Go self-hosted: una detection & response leggera per chi non ha budget da XDR commerciale.
-- [afernandesvigo/draugrtector](https://github.com/afernandesvigo/draugrtector)
-  - Honeypot che riconosce dal proprio server il framework di attacco agentico ARTEX, con codice a supporto di un paper: deception mirata alla nuova minaccia degli agenti AI offensivi.
-- [RedTeamRaccoon/ai-pentest-framework-indicators](https://github.com/RedTeamRaccoon/ai-pentest-framework-indicators)
-  - Indicatori, regole Sigma e YARA pronti all'uso per 22 framework open-source di pentest AI: copertura concreta per un SOC che vuole vederli arrivare.
+- [osert-org/osert-suite](https://github.com/osert-org/osert-suite)
+  - Suite open-source di web security testing con proxy, Repeater e Intruder: un'alternativa libera a Burp che in pochi mesi ha superato le 3.000 stelle.
+- [eunomia-bpf/ActPlane](https://github.com/eunomia-bpf/ActPlane)
+  - Applica policy di information flow via eBPF direttamente agli agenti AI: controllo a livello kernel su cosa un agente può leggere e dove può inviarlo.
+- [saenel/ArtexFight](https://github.com/saenel/ArtexFight)
+  - Reverse proxy difensivo che riconosce le sonde automatiche e dirotta le sessioni sospette su decoy sintetici: deception pensata per gli attacchi guidati da agenti AI.
 
 <a id="archive"></a>
 
@@ -70,6 +70,7 @@ Testo completo: [digests/2026/12/2026-12-31.md](digests/2026/12/2026-12-31.md)
 
 | Date / Data | File |
 | --- | --- |
+| 2027-01-01 | [digests/2027/01/2027-01-01.md](digests/2027/01/2027-01-01.md) |
 | 2026-12-31 | [digests/2026/12/2026-12-31.md](digests/2026/12/2026-12-31.md) |
 | 2026-12-30 | [digests/2026/12/2026-12-30.md](digests/2026/12/2026-12-30.md) |
 | 2026-12-29 | [digests/2026/12/2026-12-29.md](digests/2026/12/2026-12-29.md) |
